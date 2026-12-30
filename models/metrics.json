@@ -1,0 +1,72 @@
+{
+  "dataset": "Synthetic telemetry generated locally; not a real-world benchmark",
+  "training_samples": 1800,
+  "test_samples": 600,
+  "seed": 42,
+  "accuracy": 0.98,
+  "macro_precision": 0.9627,
+  "macro_recall": 0.9919,
+  "macro_f1": 0.9763,
+  "labels": [
+    "Normal",
+    "Credential abuse",
+    "Traffic anomaly",
+    "Data transfer anomaly"
+  ],
+  "confusion_matrix": [
+    [
+      358,
+      3,
+      0,
+      9
+    ],
+    [
+      0,
+      95,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      68,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      67
+    ]
+  ],
+  "feature_importance": [
+    {
+      "name": "Outbound MB / 5 min",
+      "importance": 0.2772
+    },
+    {
+      "name": "Failed logins / 5 min",
+      "importance": 0.2204
+    },
+    {
+      "name": "Blocked connections / 5 min",
+      "importance": 0.1697
+    },
+    {
+      "name": "Distinct source IPs / 5 min",
+      "importance": 0.1614
+    },
+    {
+      "name": "Requests / min",
+      "importance": 0.1277
+    },
+    {
+      "name": "Outside business hours",
+      "importance": 0.0226
+    },
+    {
+      "name": "Unusual region",
+      "importance": 0.0209
+    }
+  ]
+}

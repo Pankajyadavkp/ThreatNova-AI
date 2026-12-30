@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ThreatNova AI | Security Intelligence Platform</title>
+<link rel="icon" type="image/png" href="/logo.png?v=gold">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="locked">
+<section id="entry" class="panel">
+<img src="/logo.png" width="62" height="62" alt="">
+<h1>ThreatNova AI</h1><p id="intro">Connecting to your local workspace…</p>
+<form id="login"><label>Username<input name="name" required minlength="3" maxlength="32" autocomplete="username"></label>
+<label>Password · 12–128 characters<input type="password" name="password" required minlength="12" maxlength="128" autocomplete="current-password"></label>
+<button id="enter" disabled>Sign in</button><p id="loginerror" role="alert"></p></form>
+<details><summary>About ThreatNova AI</summary><p>A local academic dashboard for exploring simulated security events, reviewing machine learning predictions and recording investigations. Sign in to see how the models work.</p></details>
+</section>
+<header class="topbar">
+<a class="brand" href="#overview"><img src="/logo.png" width="44" height="44" alt=""><span>ThreatNova <b>AI</b><small>Security workspace</small></span></a>
+<nav aria-label="Sections">
+<a href="#overview">Dashboard</a><a id="resourceLink" hidden href="#resources">System monitor</a><a href="#events">Incident history</a><a href="#analysis">Analyze events</a>
+<a href="#tools">URL &amp; password tools</a><a href="#model">Model results</a><a href="#reports">Reports</a><a href="#admin" id="adminLink" hidden>Admin</a><a href="#about">About</a>
+</nav><div class="profile"><strong id="profile"></strong><button class="secondary" id="logout">Sign out</button></div>
+</header>
+<main>
+<div class="utility"><button id="bell" class="secondary">Alerts</button><button id="theme" class="secondary">Light mode</button></div>
+<section id="overview" class="heading"><div><p class="eyebrow">LOCAL WORKSPACE</p><h1>Security overview</h1></div>
+<button id="demo">Generate 30 demo events</button></section>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <section class="kpis" aria-label="Event statistics">
+    <article><span>Total events</span><strong id="total">—</strong><small>Analyzed telemetry windows</small></article>
+    <article><span>Flagged events</span><strong id="flagged">—</strong><small>Risk or anomaly detected</small></article>
+    <article><span>Active incidents</span><strong id="active">—</strong><small>Open or investigating</small></article>
+    <article class="critical"><span>High / critical</span><strong id="high">—</strong><small>Priority review recommended</small></article>
+  </section>
+  <section class="panel" id="resources" hidden>
+<div class="panel-head"><h2>System monitor</h2><button id="toggleMonitor" class="secondary">Pause</button></div>
+<p id="sampleTime">Waiting for the first sample…</p>
+<div class="mini-grid" id="resourceGrid"></div>
+<p id="auditCounts"></p><small>Admin only · Windows Security log events over five minutes, refreshed every minute. Includes service logons. Resource use alone cannot establish an attack.</small>
+</section>
+<section class="chartgrid">
+    <article class="panel"><div class="panel-title"><h2>Threat categories</h2><span>Classifier predictions</span></div><div id="categories" class="bars"></div></article>
+    <article class="panel"><div class="panel-title"><h2>Severity distribution</h2><span>Priority score</span></div><div id="severity-chart" class="bars"></div></article>
+  </section>
+  <section class="panel"><div class="panel-title"><h2>Event breakdown</h2><span>Choose a category to see its share</span></div>
+<div class="ringgrid"><canvas id="ring" width="400" height="400" aria-label="Event category shares"></canvas><div id="keys"></div></div></section>
+<section id="events" class="panel">
+    <div class="sectionbar"><div><h2>Incident queue</h2><p>Review recent events and record an investigation.</p></div><div class="filters"><label>Search recent results<input id="find" placeholder="Host, ID or prediction"></label><label>Status <select id="status-filter"><option value="">All</option><option>Open</option><option>Investigating</option><option>Resolved</option><option>False positive</option></select></label><label>Severity <select id="severity-filter"><option value="">All</option><option>Critical</option><option>High</option><option>Medium</option><option>Low</option><option>Normal</option></select></label><button id="refresh" class="secondary">Refresh</button></div></div>
+    <div class="tablewrap"><table><thead><tr><th>Event</th><th>Source</th><th>Prediction</th><th>Risk</th><th>Severity</th><th>Status</th><th></th></tr></thead><tbody id="events-body"></tbody></table></div>
+    <p class="footnote">Showing up to 250 recent matching events. CSV export includes up to 10,000 recent events.</p>
+  </section>
+  <section id="analysis" class="workgrid">
+    <article class="panel">
+      <div class="panel-title"><h2>Analyze telemetry</h2><span>Manual event</span></div>
+      <form id="analyze">
+        <label>Source / host<input name="source" value="workstation-01" maxlength="80" required></label>
+        <div class="formgrid">
+          <label>Failed logins / 5 min<input type="number" name="failed_logins_5m" min="0" max="100" value="2" required></label>
+          <label>Distinct IPs / 5 min<input type="number" name="distinct_source_ips_5m" min="1" max="100" value="2" required></label>
+          <label>Requests / min<input type="number" name="requests_1m" min="0" max="3000" value="80" required></label>
+          <label>Outbound MB / 5 min<input type="number" name="outbound_mb_5m" min="0" max="20000" step="0.1" value="40" required></label>
+          <label>Blocked connections / 5 min<input type="number" name="blocked_connections_5m" min="0" max="1000" value="3" required></label>
+          <label>Unusual region<select name="unusual_region"><option value="0">No</option><option value="1">Yes</option></select></label>
+          <label>Outside business hours<select name="off_hours"><option value="0">No</option><option value="1">Yes</option></select></label>
+        </div>
+        <button type="submit" class="primary">Analyze &amp; save event</button>
+      </form>
+      <div id="result" aria-live="polite" class="result" hidden></div>
+    </article>
+    <article class="panel upload">
+      <div class="panel-title"><h2>Batch import</h2><span>CSV telemetry</span></div>
+      <p>Import up to 250 telemetry windows with the same feature columns as the sample file. Each row is analyzed and recorded in SQLite.</p>
+      <label class="drop">Select CSV file<input id="csv-file" type="file" accept=".csv,text/csv"></label>
+      <button id="import" class="primary">Analyze CSV records</button>
+      <a id="sample-csv" href="#">Download example CSV</a>
+      <div class="note"><h3>Demo workflow</h3><ol><li>Simulate Threats or import the sample dataset.</li><li>Review prediction scores and anomaly signals.</li><li>Move a flagged event to Investigating, add notes, then resolve it.</li></ol></div>
+      <p class="footnote">Use only synthetic or authorized telemetry. This app does not connect to or scan networks.</p>
+    </article>
+  </section>
+  <section id="tools" class="workgrid">
+<article class="panel"><h2>URL risk demo</h2><p>Analyze a sample address without opening it. Only six yes/no features go to the local model.</p>
+<form id="urlForm"><label>Sample URL<input type="url" id="urlText" placeholder="https://example.org" required maxlength="2048"></label><button>Check URL</button></form><p id="urlResult" role="status"></p><small>Synthetic model. A low score cannot establish whether a site is safe.</small></article>
+<article class="panel"><h2>Password check</h2><p>Try a made-up example. This estimate runs in your browser.</p>
+<label>Sample password<input id="samplePw" type="password" autocomplete="off" maxlength="128"></label>
+<progress id="strength" max="4" value="0"></progress><p id="pwResult">Try a long, unique passphrase.</p><small>Simple length and pattern check. No breach database lookup.</small></article></section>
+<section id="model" class="panel">
+    <div class="sectionbar"><div><h2>Model evaluation</h2><p id="dataset-info">Loading evaluation…</p></div><span class="pill">Synthetic holdout data</span></div>
+    <div class="metrics" id="metrics"></div>
+    <div class="chartgrid modelgrid"><article><h3>Feature importance</h3><p class="footnote">Global Random Forest importance, not per-event attribution.</p><div id="importance" class="bars"></div></article><article><h3>Confusion matrix</h3><p class="footnote">Rows = actual; columns = predicted.</p><div class="tablewrap"><table id="matrix"></table></div></article></div>
+    <p class="footnote">Results measure simulated patterns only. They do not establish real-world detection effectiveness or production readiness.</p>
+  </section>
+  <section class="panel" id="reports"><h2>Reports</h2><p>CSV contains up to 10,000 recent events. The printable report includes overall counts, model metrics and the currently visible incident rows.</p>
+<div class="actions"><a class="button" href="/api/export">Download CSV</a><button class="secondary" id="print">Print / Save as PDF</button></div></section>
+<section class="panel" id="admin" hidden><h2>Admin panel</h2>
+<div class="workgrid"><article><h3>Register an analyst</h3><p>Analysts can review, edit and export shared incidents.</p><form id="add"><label>Username<input name="name" required minlength="3" maxlength="32" autocomplete="off"></label><label>Temporary workspace password<input name="password" type="password" required minlength="12" maxlength="128" autocomplete="new-password"></label><button>Create account</button></form><p id="added" role="status"></p></article>
+<article><h3>Recent successful logins · UTC</h3><div id="logins"></div></article></div>
+<h3>Email summary</h3><p id="mailStatus"></p><button id="mail" disabled>Send counts to configured recipient</button></section>
+<section id="about" class="panel"><div class="brand"><img src="/logo.png" width="46" alt=""><h2>About ThreatNova AI</h2></div>
+<p>ThreatNova AI is a local cybersecurity training project. It helps you decide which events to review first and keep a record of your findings.</p>
+<div class="workgrid"><article><h3>How an event is scored</h3><p>A Random Forest uses seven inputs, including failed logins and outbound traffic, to classify each event. An Isolation Forest compares the event with simulated normal activity.</p>
+<p>The priority score assigns up to 85 points for the classifier’s estimated chance of a non-normal event and 15 points for an unusual pattern. It helps order reviews. It cannot confirm an attack.</p></article>
+<article><h3>Try an investigation</h3><p>Generate demo events, select an incident and choose Review. Record what you observed and change the status. Reopen the event to see your saved note.</p>
+<h3>Data and limits</h3><p>Events and accounts are stored in local SQLite. Demo records and training data are synthetic. The app has no live monitoring or automatic blocking. Use authorized data only.</p></article></div>
+<details><summary>Technology and model limits</summary><p>Python, scikit-learn, SQLite and JavaScript. The URL demo uses logistic regression trained on generated binary features. It has no reputation feed or independent validation. The metrics above measure the event classifier only.</p></details></section>
+<footer>ThreatNova AI · Academic project</footer>
+</main>
+<dialog id="detail">
+  <form id="triage"><div class="sectionbar"><h2 id="detail-title">Event details</h2><button type="button" id="close" class="secondary" aria-label="Close">Close</button></div>
+    <div id="details"></div>
+    <label>Investigation status<select id="new-status"><option>Open</option><option>Investigating</option><option>Resolved</option><option>False positive</option></select></label>
+    <label>Analyst note<textarea id="note" maxlength="500" rows="3" placeholder="Add review findings…"></textarea></label>
+    <button type="submit" class="primary">Save investigation</button><p id="modal-error" role="alert"></p>
+  </form>
+</dialog>
+<script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+source,failed_logins_5m,distinct_source_ips_5m,requests_1m,outbound_mb_5m,blocked_connections_5m,unusual_region,off_hours
+office-laptop,1,2,70,45,2,0,0
+auth-gateway,44,32,120,35,12,1,1
+web-gateway,3,46,1800,130,220,0,0
+file-server,2,3,88,8500,4,1,1

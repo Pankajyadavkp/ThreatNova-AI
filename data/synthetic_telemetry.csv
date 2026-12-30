@@ -1,0 +1,2401 @@
+failed_logins_5m,distinct_source_ips_5m,requests_1m,outbound_mb_5m,blocked_connections_5m,unusual_region,off_hours,label
+13,41,133,72.2,6,1,1,Credential abuse
+0,45,287,134.8,28,0,0,Normal
+4,3,118,306.4,21,0,0,Normal
+4,1,243,172.1,24,1,0,Normal
+5,4,43,12894.9,14,1,0,Data transfer anomaly
+2,19,1050,67.8,591,0,0,Traffic anomaly
+6,5,293,71.1,20,0,0,Normal
+5,7,145,22.1,20,0,0,Normal
+35,41,79,79.7,35,1,1,Credential abuse
+1,1,64,6554.8,10,0,0,Normal
+4,1,66,218.5,34,0,0,Normal
+2,8,9,305.3,16,0,0,Normal
+4,4,86,120.3,10,0,0,Normal
+5,8,17,36.7,23,0,0,Normal
+1,2,256,261.3,34,0,1,Normal
+4,7,116,297.3,12,0,0,Normal
+7,2,134,72.7,21,1,0,Normal
+0,4,42,289.8,21,1,0,Normal
+2,8,132,251.3,26,0,1,Normal
+7,1,58,20.3,21,0,1,Normal
+2,7,101,89.9,15,0,1,Normal
+1,31,2014,267.7,542,0,0,Traffic anomaly
+0,68,1518,1.7,478,0,0,Traffic anomaly
+55,24,105,95.6,3,1,0,Credential abuse
+2,40,2003,26.6,167,1,1,Traffic anomaly
+0,2,222,210.7,33,0,0,Normal
+4,7,75,215.3,19,0,0,Normal
+1,24,283,69.0,16,0,0,Normal
+7,5,321,314.8,33,1,0,Normal
+21,25,67,284.8,35,1,0,Credential abuse
+0,2,224,265.6,2,1,0,Normal
+7,7,295,4.1,4,0,0,Normal
+5,3,228,41.7,19,0,0,Normal
+5,4,135,213.8,22,0,0,Normal
+55,25,91,312.4,11,0,1,Credential abuse
+38,18,89,252.2,6,1,0,Credential abuse
+3,45,1788,211.6,566,0,0,Traffic anomaly
+5,1,67,4312.5,16,1,1,Data transfer anomaly
+1,7,303,61.6,2,0,1,Normal
+3,6,228,23.3,21,0,0,Normal
+4,7,175,10124.7,18,0,1,Data transfer anomaly
+6,1,163,92.5,27,0,0,Normal
+3,8,94,211.2,18,0,0,Normal
+3,70,648,258.3,511,1,0,Traffic anomaly
+56,10,261,128.5,9,0,1,Credential abuse
+50,37,293,80.5,7,0,0,Credential abuse
+6,8,89,12670.0,30,0,1,Data transfer anomaly
+7,2,154,75.8,21,0,0,Normal
+2,4,40,133.3,21,0,0,Normal
+0,7,252,2.9,22,0,0,Normal
+3,61,1026,88.1,523,1,0,Traffic anomaly
+0,7,311,13062.7,1,1,1,Data transfer anomaly
+5,7,150,240.9,53,0,1,Normal
+5,4,43,3350.7,2,1,1,Data transfer anomaly
+53,11,139,245.6,10,0,1,Credential abuse
+4,7,211,301.3,12,1,0,Normal
+4,2,25,250.7,22,0,0,Normal
+7,76,1456,307.5,596,0,0,Traffic anomaly
+4,6,133,266.0,5,0,0,Normal
+6,6,22,158.7,20,0,1,Normal
+4,1,272,303.4,5,0,0,Normal
+7,8,237,253.9,5,0,0,Normal
+30,33,291,170.4,27,1,1,Credential abuse
+1,3,106,70.0,30,0,0,Normal
+1,4,159,73.6,11,0,0,Normal
+0,5,72,204.5,31,0,1,Normal
+5,3,34,81.5,30,0,1,Normal
+0,3,84,259.8,19,1,0,Normal
+3,7,238,290.8,19,0,0,Normal
+12,14,328,68.3,5,1,1,Credential abuse
+3,5,152,225.3,29,1,0,Normal
+3,19,594,174.7,214,0,0,Traffic anomaly
+4,8,71,150.5,19,0,0,Normal
+1,1,229,235.3,16,1,0,Normal
+0,45,1093,13.8,644,0,0,Traffic anomaly
+1,52,2036,131.3,552,0,0,Traffic anomaly
+0,8,53,13034.4,20,1,0,Data transfer anomaly
+0,4,273,116.4,31,0,0,Normal
+4,8,256,1025.3,15,0,0,Normal
+1,8,68,7854.1,9,0,1,Data transfer anomaly
+2,7,105,3738.6,32,0,1,Normal
+4,71,1763,232.6,385,0,0,Traffic anomaly
+7,6,104,313.9,15,0,0,Normal
+7,7,205,316.3,9,0,1,Normal
+1,8,59,168.8,29,1,1,Normal
+1,8,143,12851.6,25,1,0,Data transfer anomaly
+35,10,324,22.8,18,0,0,Credential abuse
+4,1,31,104.5,3,0,0,Normal
+2,3,97,26.2,24,0,0,Normal
+7,5,243,82.4,0,0,0,Normal
+1,8,184,316.1,19,0,0,Normal
+3,47,439,35.0,450,0,0,Traffic anomaly
+0,8,154,248.5,14,0,0,Normal
+31,12,329,207.2,19,1,1,Credential abuse
+2,6,279,161.1,17,0,0,Normal
+4,6,66,150.4,4,0,0,Normal
+31,20,54,253.2,0,0,0,Credential abuse
+3,8,20,198.6,35,0,0,Normal
+39,11,217,38.2,2,1,0,Credential abuse
+6,3,220,209.9,31,0,0,Normal
+42,45,235,304.2,23,1,1,Credential abuse
+7,2,116,205.7,1,1,0,Normal
+3,28,361,67.1,328,0,0,Traffic anomaly
+2,5,97,36.1,1,0,0,Normal
+0,3,143,17.7,26,0,0,Normal
+1,76,1585,71.7,514,0,0,Traffic anomaly
+7,7,226,219.9,31,0,0,Normal
+2,2,72,88.7,35,0,0,Normal
+6,2,66,273.0,35,0,1,Normal
+5,8,212,133.7,6,0,0,Normal
+7,2,54,5872.0,5,1,1,Data transfer anomaly
+1,7,189,279.7,27,0,0,Normal
+14,26,303,162.9,9,0,1,Credential abuse
+6,1,319,297.4,17,1,0,Normal
+5,1,100,14589.8,25,0,1,Data transfer anomaly
+2,6,167,231.2,5,0,1,Normal
+1,5,234,212.2,31,0,0,Normal
+5,7,64,91.4,31,0,0,Normal
+0,1,112,4661.5,13,0,1,Data transfer anomaly
+3,6,1179,127.7,2,0,0,Normal
+6,7,156,37.7,1,0,1,Normal
+5,2,1527,270.4,15,0,0,Normal
+5,3,47,163.8,7,0,1,Normal
+2,4,60,47.7,12,0,1,Normal
+7,8,296,243.4,28,0,0,Normal
+5,6,85,4446.5,30,0,1,Data transfer anomaly
+0,6,154,25.5,5,0,0,Normal
+0,8,300,208.9,20,0,0,Normal
+5,2,266,207.1,2,0,0,Normal
+2,6,198,293.8,24,0,0,Normal
+5,29,1715,31.1,128,0,0,Traffic anomaly
+5,5,208,42.1,5,0,0,Normal
+1,53,2341,116.4,241,0,0,Traffic anomaly
+1,5,1569,163.0,34,0,0,Normal
+31,19,91,58.7,10,0,0,Credential abuse
+3,66,2241,309.0,333,0,1,Traffic anomaly
+6,3,110,256.6,8,0,1,Normal
+1,2,153,27.8,10,0,0,Normal
+3,8,186,297.8,26,1,0,Normal
+5,4,22,11964.6,6,1,1,Data transfer anomaly
+17,39,237,197.3,5,0,0,Credential abuse
+3,18,804,16.2,556,0,0,Traffic anomaly
+3,3,157,137.9,22,0,0,Normal
+5,2,277,174.6,32,0,0,Normal
+48,10,16,114.9,4,0,0,Credential abuse
+5,3,245,406.8,30,0,0,Normal
+3,1,169,298.7,32,0,0,Normal
+3,5,190,276.0,3,0,0,Normal
+6,8,205,109.2,11,0,0,Normal
+1,7,627,138.4,11,0,0,Normal
+6,3,235,113.1,2,0,0,Normal
+0,2,215,116.9,10,0,1,Normal
+0,14,978,76.3,505,0,0,Traffic anomaly
+1,3,279,118.1,20,0,0,Normal
+47,22,295,38.6,16,0,0,Credential abuse
+1,8,96,287.7,28,0,0,Normal
+5,2,289,13942.6,19,0,1,Data transfer anomaly
+3,3,129,253.1,1,0,0,Normal
+2,2,41,12429.6,30,0,1,Data transfer anomaly
+5,3,290,205.1,11,0,1,Normal
+1,76,1513,53.5,125,0,0,Traffic anomaly
+45,41,328,97.6,34,1,0,Credential abuse
+34,43,49,15.5,16,0,1,Credential abuse
+4,8,133,4571.8,25,0,1,Normal
+5,3,168,275.8,20,0,0,Normal
+5,2,786,78.1,7,0,0,Normal
+6,75,2262,260.5,555,0,1,Traffic anomaly
+1,7,266,6572.7,15,0,0,Normal
+36,56,2001,3.6,419,0,0,Traffic anomaly
+5,5,45,124.2,28,0,0,Normal
+8,16,57,126.7,21,0,1,Credential abuse
+28,14,84,194.4,32,1,0,Credential abuse
+7,5,251,261.2,23,0,1,Normal
+0,8,143,309.5,14,0,0,Normal
+34,13,132,11.1,7,1,1,Credential abuse
+41,28,78,166.5,35,1,1,Credential abuse
+5,5,320,155.5,15,0,0,Normal
+4,4,258,10950.2,22,0,1,Data transfer anomaly
+6,6,82,13894.3,18,0,0,Data transfer anomaly
+4,77,1274,3633.2,283,0,0,Traffic anomaly
+2,1,289,313.0,10,0,0,Normal
+3,5,172,92.0,3,0,1,Normal
+0,3,221,282.4,11,0,1,Normal
+2,68,2575,4.0,581,0,0,Traffic anomaly
+7,5,106,4193.2,21,0,1,Data transfer anomaly
+11,3,320,274.1,25,0,0,Normal
+7,6,1418,14331.2,24,0,1,Data transfer anomaly
+1,8,165,51.9,32,0,0,Normal
+46,27,322,71.5,8,1,0,Credential abuse
+3,4,313,279.5,5,0,0,Normal
+1,1,288,5224.1,12,1,1,Data transfer anomaly
+1,8,36,145.6,32,0,0,Normal
+10,31,210,82.2,0,1,1,Credential abuse
+1,8,24,14684.7,11,1,0,Data transfer anomaly
+6,7,49,218.8,34,0,0,Normal
+6,3,122,10912.8,1,1,1,Data transfer anomaly
+2,5,104,300.0,7,1,0,Normal
+0,4,113,13140.7,2,1,1,Data transfer anomaly
+0,3,265,317.9,14,0,0,Normal
+5,4,162,280.5,179,0,0,Normal
+34,30,32,311.2,24,1,1,Credential abuse
+3,5,81,258.0,3,0,0,Normal
+3,4,112,106.4,5,0,0,Normal
+0,2,104,257.7,35,0,1,Normal
+0,4,105,307.9,7,0,0,Normal
+30,23,130,177.1,18,1,1,Credential abuse
+7,6,112,119.3,26,1,0,Normal
+6,5,86,63.6,14,0,0,Normal
+30,14,258,309.3,31,1,0,Credential abuse
+0,1,46,12709.0,466,0,1,Data transfer anomaly
+7,8,16,3.1,35,0,1,Normal
+4,1,265,260.4,27,0,0,Normal
+2,4,106,198.7,16,0,0,Normal
+5,8,297,78.6,14,0,0,Normal
+6,8,36,204.1,10,1,0,Normal
+1,1,125,68.4,30,0,0,Normal
+0,3,169,6.0,13,0,0,Normal
+1,5,91,180.9,24,0,0,Normal
+57,43,35,32.2,14,0,1,Credential abuse
+4,8,259,73.8,35,0,0,Normal
+58,44,134,228.5,5,1,1,Credential abuse
+4,8,192,243.9,6,0,1,Normal
+6,2,21,29.6,35,1,0,Normal
+4,7,206,249.6,35,0,0,Normal
+6,3,79,86.8,17,0,1,Normal
+7,2,192,81.3,15,0,0,Normal
+2,5,11,303.7,21,0,0,Normal
+6,3,161,103.3,12,0,1,Normal
+7,4,174,121.0,25,0,0,Normal
+2,1,244,10530.8,13,0,0,Data transfer anomaly
+4,4,137,211.1,27,0,1,Normal
+6,7,286,12.7,23,0,0,Normal
+1,4,189,9860.1,2,1,0,Data transfer anomaly
+1,5,121,163.9,33,0,0,Normal
+7,3,184,319.3,30,0,0,Normal
+2,6,167,3508.0,13,0,0,Normal
+1,1,183,207.7,10,0,0,Normal
+5,7,244,75.0,25,0,1,Normal
+3,8,311,138.0,0,0,1,Normal
+1,72,2511,60.6,365,0,1,Traffic anomaly
+27,43,188,270.7,11,0,0,Credential abuse
+1,3,199,222.2,32,0,0,Normal
+7,3,292,54.2,18,0,0,Normal
+5,1,256,44.6,24,0,0,Normal
+10,21,258,54.4,1,1,1,Credential abuse
+7,2,301,37.4,34,0,0,Normal
+7,4,225,33.7,15,0,0,Normal
+1,8,68,248.4,15,0,0,Normal
+6,54,2530,45.4,332,0,0,Traffic anomaly
+4,5,301,10106.5,32,0,0,Normal
+2,3,135,10289.2,20,0,1,Data transfer anomaly
+7,2,55,129.5,17,0,0,Normal
+0,2,242,203.5,22,0,0,Normal
+3,8,145,8687.4,18,1,1,Data transfer anomaly
+1,8,16,40.6,10,0,1,Normal
+2,4,89,279.9,17,1,0,Normal
+4,4,227,210.1,6,1,0,Normal
+7,1,12,222.9,7,0,0,Normal
+6,2,60,33.9,23,0,1,Normal
+30,17,43,170.2,0,0,1,Credential abuse
+35,24,59,45.7,7,0,1,Credential abuse
+4,1,162,66.5,32,0,0,Normal
+3,11,1829,37.0,369,0,1,Traffic anomaly
+6,12,626,218.9,59,0,0,Traffic anomaly
+0,7,267,92.4,32,0,0,Normal
+17,38,50,99.9,32,1,0,Credential abuse
+35,11,231,233.9,15,1,0,Credential abuse
+41,37,14,226.8,0,0,0,Credential abuse
+4,2,23,107.9,27,0,1,Normal
+1,8,241,163.9,3,0,0,Normal
+1,2,124,237.3,0,1,0,Normal
+6,3,99,298.0,2,0,0,Normal
+5,4,221,293.2,20,0,1,Normal
+0,3,122,257.6,2,0,1,Normal
+4,6,52,177.4,0,0,0,Normal
+54,38,196,263.0,31,0,1,Credential abuse
+0,6,8,243.1,24,0,0,Normal
+3,7,259,307.6,9,0,1,Normal
+6,16,242,9721.5,5,0,1,Data transfer anomaly
+5,7,175,102.5,17,0,0,Normal
+1,55,1200,53.4,507,0,1,Traffic anomaly
+1,2,303,258.6,19,0,0,Normal
+3,6,210,9400.6,19,0,0,Normal
+3,2,244,33.5,8,0,1,Normal
+3,7,198,219.9,5,0,0,Normal
+1,4,235,259.2,5,0,0,Normal
+7,1,94,1900.9,27,0,0,Normal
+2,5,151,143.3,9,1,0,Normal
+6,8,39,29.0,24,0,1,Normal
+0,7,191,154.0,31,0,0,Normal
+0,6,313,70.9,17,1,0,Normal
+3,17,1248,80.1,634,0,0,Traffic anomaly
+5,13,1790,76.5,626,0,0,Traffic anomaly
+3,8,285,99.6,31,1,1,Normal
+7,1,177,293.8,12,0,0,Normal
+5,56,647,48.1,427,0,0,Traffic anomaly
+48,35,162,103.9,10,0,1,Credential abuse
+16,15,309,260.8,24,0,0,Credential abuse
+0,3,316,102.5,14,0,1,Normal
+1,4,185,314.4,10,0,0,Normal
+58,10,13,85.6,15,0,1,Credential abuse
+2,7,260,282.3,22,0,1,Normal
+3,23,653,24.5,395,0,0,Traffic anomaly
+1,2,181,190.5,30,0,0,Normal
+43,38,35,33.3,13,1,1,Credential abuse
+7,3,35,116.1,27,1,0,Normal
+1,1,113,55.5,18,0,0,Normal
+7,58,1863,30.1,236,0,0,Traffic anomaly
+7,5,1108,268.0,3,0,0,Normal
+3,1,206,262.1,26,0,0,Normal
+3,8,161,26.2,2,0,0,Normal
+16,6,237,56.1,10,1,0,Credential abuse
+2,5,171,8482.4,4,0,0,Data transfer anomaly
+6,2,220,48.7,6,0,0,Normal
+5,7,143,123.2,31,0,0,Normal
+6,1,210,284.8,21,0,1,Normal
+5,1,180,261.7,19,0,0,Normal
+54,30,161,311.8,28,0,1,Credential abuse
+6,8,272,4976.8,3,1,1,Data transfer anomaly
+0,68,557,280.2,414,0,0,Traffic anomaly
+7,7,71,218.3,15,0,0,Normal
+5,46,462,268.2,219,0,0,Traffic anomaly
+3,11,2291,208.9,180,1,0,Traffic anomaly
+25,31,137,195.1,19,0,0,Credential abuse
+4,7,307,33.6,32,0,0,Normal
+4,5,63,154.7,21,0,0,Normal
+4,4,84,166.0,15,0,0,Normal
+32,6,21,210.1,18,0,0,Credential abuse
+3,8,191,162.8,10,0,0,Normal
+2,5,294,244.4,11,0,0,Normal
+3,5,223,252.4,21,0,0,Normal
+0,2,249,284.7,32,0,0,Normal
+2,3,110,110.3,29,0,0,Normal
+5,3,168,203.4,0,0,1,Normal
+2,8,53,42.3,27,0,0,Normal
+40,4,199,304.1,20,0,0,Normal
+12,6,167,42.1,24,1,1,Credential abuse
+5,7,76,110.3,31,0,1,Normal
+6,1,124,7792.4,8,0,1,Data transfer anomaly
+4,1,312,318.3,6,0,1,Normal
+6,2,288,7278.3,9,0,0,Normal
+26,11,222,266.0,6,0,1,Credential abuse
+7,71,1704,95.2,285,0,0,Traffic anomaly
+7,42,1296,249.7,512,0,1,Traffic anomaly
+7,1,59,260.4,2,0,0,Normal
+1,2,31,4.1,8,0,1,Normal
+4,2,198,261.0,11,0,0,Normal
+7,23,2054,37.1,649,0,0,Traffic anomaly
+7,3,320,122.1,22,0,0,Normal
+49,24,257,37.0,26,1,0,Credential abuse
+38,26,273,167.9,6,0,0,Credential abuse
+0,19,2363,162.3,373,0,0,Traffic anomaly
+0,4,289,6912.9,25,1,1,Data transfer anomaly
+7,1,60,129.7,311,0,1,Normal
+3,8,182,5280.2,3,0,0,Data transfer anomaly
+7,2,57,243.2,14,1,0,Normal
+5,62,788,287.1,305,0,0,Traffic anomaly
+6,4,242,264.0,12,0,1,Normal
+1,8,242,8166.8,32,0,1,Data transfer anomaly
+2,3,73,34.0,20,0,0,Normal
+3,5,211,6455.4,18,0,0,Data transfer anomaly
+16,45,110,67.9,18,0,1,Credential abuse
+1,22,295,154.2,26,0,1,Credential abuse
+0,1,110,86.2,10,0,0,Normal
+4,4,285,11.3,28,0,0,Normal
+6,58,1937,251.2,471,0,1,Traffic anomaly
+5,1,14,13110.2,12,0,0,Data transfer anomaly
+40,11,158,144.2,4,1,1,Credential abuse
+4,1,177,149.8,9,1,0,Normal
+4,38,1103,176.5,163,0,0,Traffic anomaly
+6,2,186,71.6,13,0,0,Normal
+7,1,66,13815.7,28,1,1,Data transfer anomaly
+1,7,139,173.3,18,1,0,Normal
+7,8,30,95.6,546,0,1,Normal
+1,4,330,247.8,27,0,1,Normal
+6,17,1381,8.6,616,1,1,Traffic anomaly
+7,7,229,101.9,24,0,0,Normal
+46,9,191,297.0,6,1,0,Credential abuse
+0,79,1558,171.2,192,0,0,Traffic anomaly
+5,1,291,9131.3,9,0,1,Data transfer anomaly
+47,20,219,289.9,32,1,1,Credential abuse
+7,72,1705,215.3,410,1,0,Traffic anomaly
+47,23,325,23.3,12,0,1,Credential abuse
+6,45,1822,100.9,182,0,0,Traffic anomaly
+7,8,236,115.4,19,0,1,Normal
+4,3,283,63.7,4,0,0,Normal
+49,13,26,177.0,34,1,1,Credential abuse
+50,19,245,160.9,5,0,0,Credential abuse
+2,8,89,58.1,9,0,0,Normal
+7,4,40,85.3,14,1,1,Normal
+7,8,31,13.7,20,0,0,Normal
+4,3,770,209.5,23,0,0,Normal
+3,7,188,9241.3,22,1,1,Data transfer anomaly
+4,4,84,60.6,23,0,0,Normal
+5,2,254,216.4,30,0,1,Normal
+0,3,301,190.0,8,0,1,Normal
+4,3,272,306.7,1,0,0,Normal
+3,8,318,9192.2,30,0,0,Data transfer anomaly
+14,5,183,295.2,4,1,0,Credential abuse
+2,2,98,152.8,2,0,0,Normal
+2,1,228,167.5,23,0,0,Normal
+7,7,187,11593.2,6,1,0,Data transfer anomaly
+4,45,10,227.2,0,0,1,Normal
+6,56,1478,50.4,451,0,0,Traffic anomaly
+7,3,197,179.4,30,0,0,Normal
+58,25,125,143.5,10,0,0,Credential abuse
+6,24,54,263.6,30,0,0,Normal
+0,41,213,196.9,33,0,0,Normal
+0,4,273,92.2,2,0,0,Normal
+33,26,130,210.0,10,0,1,Credential abuse
+1,2,289,91.8,35,0,0,Normal
+3,8,214,184.4,16,0,0,Normal
+5,2,270,306.2,34,0,0,Normal
+7,4,181,12992.4,29,1,1,Data transfer anomaly
+3,43,155,132.6,339,0,1,Traffic anomaly
+2,8,168,113.8,17,0,0,Normal
+3,4,131,279.4,13,0,0,Normal
+1,2,48,216.6,31,0,0,Normal
+7,6,325,101.6,17,0,0,Normal
+3,3,35,168.7,27,0,0,Normal
+2,8,69,223.7,29,0,1,Normal
+1,6,193,196.5,16,0,0,Normal
+5,6,102,5761.9,13,0,1,Data transfer anomaly
+3,2,146,2572.0,35,1,0,Data transfer anomaly
+7,3,330,165.9,20,0,0,Normal
+6,2,91,20.2,16,0,0,Normal
+5,6,294,178.8,16,0,0,Normal
+64,9,153,114.3,32,1,1,Credential abuse
+2,6,223,202.4,25,0,1,Normal
+5,5,144,194.1,25,0,0,Normal
+7,7,93,59.7,1,0,0,Normal
+43,7,93,127.7,6,1,1,Credential abuse
+4,3,51,209.9,24,0,0,Normal
+38,33,22,12.2,22,0,0,Credential abuse
+2,8,296,139.8,34,0,0,Normal
+7,27,1758,132.5,338,0,1,Traffic anomaly
+7,8,161,3.9,27,0,0,Normal
+3,7,295,140.4,15,0,0,Normal
+4,2,224,200.5,33,0,0,Normal
+48,33,219,61.0,4,0,1,Credential abuse
+0,3,33,310.3,1,0,1,Normal
+58,35,54,49.1,31,0,1,Credential abuse
+2,1,144,248.4,4,0,1,Normal
+6,1,70,311.9,15,0,0,Normal
+3,8,56,4991.2,533,0,1,Data transfer anomaly
+7,5,109,116.0,3,0,1,Normal
+10,41,93,254.4,7,0,1,Credential abuse
+1,4,88,160.5,21,0,0,Normal
+2,2,72,156.6,20,0,0,Normal
+7,15,2337,220.9,493,0,0,Traffic anomaly
+7,4,298,60.5,22,0,0,Normal
+2,2,279,50.5,18,0,0,Normal
+6,18,2557,198.7,441,0,0,Traffic anomaly
+12,6,173,131.7,20,0,1,Credential abuse
+7,4,58,11.1,24,0,0,Normal
+5,4,318,230.0,0,0,1,Normal
+1,8,39,1298.3,26,0,1,Data transfer anomaly
+1,77,1368,32.0,628,0,1,Traffic anomaly
+6,2,303,115.2,29,0,0,Normal
+6,80,1679,171.3,425,0,0,Traffic anomaly
+24,27,296,175.1,24,0,1,Credential abuse
+21,24,273,44.1,19,1,0,Credential abuse
+2,2,27,147.9,9,0,0,Normal
+4,2,300,128.5,13,0,0,Normal
+1,5,27,234.1,24,1,1,Normal
+6,7,69,278.5,14,0,0,Normal
+40,18,164,168.3,20,1,0,Credential abuse
+1,4,229,7373.7,25,0,0,Data transfer anomaly
+6,3,77,154.4,12,0,0,Normal
+13,11,44,85.9,27,0,1,Credential abuse
+0,5,94,316.1,28,0,0,Normal
+5,3,51,36.8,3,0,0,Normal
+4,52,1206,222.3,595,0,0,Traffic anomaly
+4,8,326,233.8,9,0,0,Normal
+0,5,95,1222.4,12,1,0,Data transfer anomaly
+5,2,17,94.3,24,0,0,Normal
+5,8,313,170.6,11,0,0,Normal
+30,26,279,98.3,31,1,1,Credential abuse
+4,1,328,878.7,24,1,1,Data transfer anomaly
+2,2,203,6655.1,14,0,1,Data transfer anomaly
+2,4,78,99.6,33,0,0,Normal
+2,28,470,178.8,371,0,0,Traffic anomaly
+6,5,234,238.8,17,0,1,Normal
+4,4,313,75.1,1,0,0,Normal
+7,6,102,272.8,31,0,1,Normal
+0,5,219,72.0,12,0,1,Normal
+7,6,242,11149.1,27,1,1,Data transfer anomaly
+42,29,239,146.8,2,0,1,Credential abuse
+0,31,2080,141.2,346,0,0,Traffic anomaly
+2,8,239,29.9,32,0,0,Normal
+53,16,219,104.2,1,0,1,Credential abuse
+53,28,54,37.4,28,0,0,Credential abuse
+6,1,95,292.0,9,0,1,Normal
+4,5,236,93.1,11,0,1,Normal
+64,35,242,159.7,31,1,0,Credential abuse
+1,1,133,282.4,17,0,0,Normal
+2,1,186,12.7,2,0,0,Normal
+0,2,221,10511.5,10,0,1,Data transfer anomaly
+5,1,55,9276.4,20,0,0,Normal
+7,3,70,222.6,17,0,0,Normal
+0,2,300,233.8,33,0,0,Normal
+4,7,319,5598.6,16,0,1,Data transfer anomaly
+9,33,320,75.2,18,0,1,Credential abuse
+6,35,1503,107.5,305,0,1,Traffic anomaly
+5,1,66,219.8,21,0,0,Normal
+3,27,2322,295.2,204,0,0,Traffic anomaly
+5,8,219,10998.2,3,0,1,Data transfer anomaly
+42,14,84,90.5,1,1,1,Credential abuse
+4,67,1589,87.6,266,0,0,Traffic anomaly
+5,1,111,292.4,28,0,0,Normal
+5,8,276,100.0,20,0,0,Normal
+2,4,26,1090.6,33,0,0,Data transfer anomaly
+1,5,19,3368.1,19,0,1,Data transfer anomaly
+14,17,88,88.3,0,1,0,Credential abuse
+4,4,95,871.8,21,1,0,Data transfer anomaly
+6,3,313,285.3,28,0,0,Normal
+49,33,298,43.0,29,1,0,Credential abuse
+4,6,208,7045.3,21,0,1,Data transfer anomaly
+2,5,186,193.8,8,0,0,Normal
+1,5,280,148.1,26,0,0,Normal
+1,6,114,260.6,27,0,0,Normal
+3,3,47,236.9,31,0,0,Normal
+7,3,165,305.9,4,0,0,Normal
+5,10,950,29.9,197,0,0,Traffic anomaly
+7,4,113,218.4,20,0,0,Normal
+6,6,53,4730.4,367,0,1,Data transfer anomaly
+4,1,128,138.7,25,0,0,Normal
+3,3,251,45.4,35,0,0,Normal
+2,3,13,23.9,1,0,0,Normal
+2,2,78,10567.9,26,0,0,Data transfer anomaly
+7,7,189,73.0,27,0,0,Normal
+4,7,287,184.9,2,0,0,Normal
+7,2,80,233.9,33,0,0,Normal
+1,2,133,151.7,4,0,0,Normal
+30,22,248,145.8,30,1,1,Credential abuse
+26,43,330,151.9,10,1,1,Credential abuse
+4,5,75,197.4,17,0,1,Normal
+2,8,197,258.7,16,0,0,Normal
+0,6,51,309.6,9,0,0,Normal
+7,3,115,185.3,22,1,0,Normal
+7,7,251,97.1,34,0,0,Normal
+6,1,155,296.8,28,0,0,Normal
+1,6,229,1879.9,17,1,0,Data transfer anomaly
+8,30,100,100.9,0,1,1,Credential abuse
+4,5,106,11.9,5,1,0,Normal
+1,2,52,274.2,8,0,0,Normal
+2,68,1482,81.8,482,0,1,Traffic anomaly
+29,7,90,250.1,17,1,0,Credential abuse
+3,7,99,206.9,6,0,0,Normal
+36,5,60,12.1,4,0,1,Credential abuse
+6,5,85,14125.7,25,1,1,Data transfer anomaly
+1,55,1715,123.6,355,0,0,Traffic anomaly
+57,22,281,7268.1,21,0,1,Credential abuse
+6,2,330,220.7,31,1,0,Normal
+3,1,311,77.1,24,1,0,Normal
+7,1,26,109.2,21,0,1,Normal
+7,12,2280,75.3,91,1,1,Traffic anomaly
+45,8,33,289.6,6,0,1,Credential abuse
+3,79,912,137.0,374,0,0,Traffic anomaly
+0,57,1025,21.2,494,0,0,Traffic anomaly
+2,6,321,121.0,10,1,0,Normal
+36,30,251,221.9,13,1,1,Credential abuse
+7,2,329,264.6,19,0,1,Normal
+1,6,284,162.9,29,0,0,Normal
+2,8,262,57.2,2,1,0,Normal
+7,1,61,237.2,34,0,0,Normal
+3,8,311,185.9,26,0,0,Normal
+5,38,651,76.6,527,0,0,Traffic anomaly
+6,3,118,297.0,29,0,0,Normal
+5,5,111,108.1,2,0,1,Normal
+7,31,1290,243.5,133,0,0,Traffic anomaly
+3,8,244,90.1,27,0,0,Normal
+2,1,221,313.7,2,0,0,Normal
+6,8,58,145.3,15,1,0,Normal
+3,3,191,95.4,5,1,0,Normal
+0,8,245,247.2,25,0,0,Normal
+56,21,205,286.0,21,0,0,Credential abuse
+1,6,36,165.2,23,0,1,Normal
+16,25,97,207.8,4,1,1,Credential abuse
+3,4,172,1242.4,17,0,1,Data transfer anomaly
+7,21,678,199.1,445,0,0,Traffic anomaly
+1,2,92,89.0,9,0,0,Normal
+49,5,285,298.2,30,1,1,Credential abuse
+5,7,304,110.4,20,0,0,Normal
+7,5,298,43.1,19,0,0,Normal
+0,3,188,8238.9,10,1,1,Data transfer anomaly
+2,3,129,5828.7,20,0,1,Data transfer anomaly
+2,6,237,812.7,10,0,0,Data transfer anomaly
+2,1,287,13486.5,21,0,0,Data transfer anomaly
+27,5,65,234.4,2,1,0,Credential abuse
+0,4,306,168.9,17,0,1,Normal
+31,29,107,157.5,32,1,0,Credential abuse
+4,6,187,99.3,28,0,1,Normal
+6,8,155,53.2,27,0,0,Normal
+2,4,163,152.4,33,0,1,Normal
+53,40,217,204.8,17,0,1,Credential abuse
+7,1,162,267.2,19,0,0,Normal
+2,46,2058,306.0,228,0,0,Traffic anomaly
+55,27,69,244.9,31,0,0,Credential abuse
+11,13,199,164.5,1,1,0,Credential abuse
+4,6,222,204.0,22,1,0,Normal
+3,3,56,192.0,10,0,0,Normal
+41,22,193,31.6,22,1,1,Credential abuse
+1,4,87,10484.4,12,0,0,Data transfer anomaly
+38,26,243,293.2,7,1,1,Credential abuse
+5,3,163,2521.3,7,1,1,Data transfer anomaly
+1,2,17,248.1,27,1,1,Normal
+0,8,68,290.8,2,1,0,Normal
+3,45,1774,214.9,405,1,0,Traffic anomaly
+3,2,58,262.4,0,0,0,Normal
+0,2,117,294.6,30,0,0,Normal
+2,6,202,14776.1,32,1,1,Data transfer anomaly
+4,49,2168,105.7,276,0,0,Traffic anomaly
+6,4,43,7393.1,30,0,0,Normal
+1,2,81,126.9,6,0,0,Normal
+3,6,110,190.8,25,0,0,Normal
+4,7,190,152.8,25,0,0,Normal
+1,5,258,159.6,8,1,0,Normal
+42,3,203,193.9,20,0,0,Normal
+29,38,111,9681.4,31,1,0,Credential abuse
+7,6,200,142.2,2,1,0,Normal
+2,8,228,43.9,24,0,1,Normal
+45,28,295,273.5,32,0,1,Credential abuse
+0,1,73,268.0,22,0,0,Normal
+55,19,227,111.1,22,1,1,Credential abuse
+5,3,18,172.8,2,0,0,Normal
+4,1,248,8780.4,20,1,0,Data transfer anomaly
+5,3,322,96.5,27,0,0,Normal
+3,5,143,16.2,25,0,0,Normal
+58,8,147,22.5,33,0,1,Credential abuse
+5,4,220,129.3,32,0,0,Normal
+2,8,117,211.8,29,0,0,Normal
+6,48,2133,65.0,465,0,1,Traffic anomaly
+1,40,2012,86.2,289,0,0,Traffic anomaly
+3,5,245,155.8,27,0,0,Normal
+0,5,150,211.1,11,0,1,Normal
+0,56,719,192.9,451,0,0,Traffic anomaly
+61,41,65,183.1,32,0,0,Credential abuse
+3,2,168,14061.5,24,1,1,Data transfer anomaly
+6,5,309,18.8,34,0,0,Normal
+3,5,82,116.8,23,0,1,Normal
+65,11,137,177.3,19,1,1,Credential abuse
+6,5,162,29.8,15,0,0,Normal
+5,7,25,88.4,5,0,0,Normal
+5,7,59,264.0,16,0,0,Normal
+5,27,362,244.1,455,0,0,Traffic anomaly
+1,2,88,80.6,8,0,0,Normal
+7,3,141,56.3,20,0,1,Normal
+6,4,18,303.4,35,0,0,Normal
+3,5,94,14389.4,445,0,1,Data transfer anomaly
+7,44,1529,72.6,551,0,0,Traffic anomaly
+3,4,152,232.8,12,0,0,Normal
+4,4,324,144.9,15,0,0,Normal
+2,6,211,220.1,24,0,0,Normal
+0,1,178,298.0,30,0,0,Normal
+0,1,137,5846.6,24,0,0,Data transfer anomaly
+7,6,247,43.1,20,0,0,Normal
+2,8,151,239.6,27,0,0,Normal
+4,29,2152,285.8,99,0,0,Traffic anomaly
+2,1,248,84.0,29,0,0,Normal
+5,8,242,158.3,9,0,1,Normal
+2,5,296,285.2,13,0,0,Normal
+6,2,134,246.1,6,0,1,Normal
+13,33,310,297.4,6,0,0,Credential abuse
+0,6,30,11134.3,28,0,0,Data transfer anomaly
+4,6,36,238.3,35,0,0,Normal
+6,2,18,272.9,10,0,0,Normal
+2,2,1049,13599.3,27,1,1,Data transfer anomaly
+7,7,251,86.6,27,1,0,Normal
+6,2,28,164.8,29,0,0,Normal
+1,5,247,10406.8,30,1,1,Data transfer anomaly
+1,1,270,35.3,27,0,0,Normal
+5,69,1085,27.1,231,1,0,Traffic anomaly
+6,5,168,188.3,29,0,0,Normal
+2,4,102,26.0,16,0,1,Normal
+1,1,95,210.2,29,0,0,Normal
+51,29,324,260.4,23,0,1,Credential abuse
+0,4,21,67.7,9,0,0,Normal
+3,31,974,246.5,500,0,1,Traffic anomaly
+7,4,111,95.1,25,1,1,Normal
+33,35,304,191.1,35,1,0,Credential abuse
+7,4,39,4347.2,27,0,0,Data transfer anomaly
+36,18,231,7.6,18,1,0,Credential abuse
+7,3,158,10243.7,24,0,0,Data transfer anomaly
+3,72,763,213.8,470,0,1,Traffic anomaly
+3,4,293,16.0,1,0,0,Normal
+0,2,180,138.4,14,0,0,Normal
+5,1,293,86.3,9,0,0,Normal
+0,8,242,308.1,7,0,0,Normal
+1,30,1546,34.6,497,0,0,Traffic anomaly
+1,3,194,107.7,8,0,1,Normal
+0,63,1827,109.9,296,0,0,Traffic anomaly
+62,50,78,256.8,26,0,1,Credential abuse
+1,37,181,101.4,10,0,0,Normal
+4,7,213,283.6,35,0,0,Normal
+4,3,214,143.3,13,0,0,Normal
+5,7,109,282.0,5,1,0,Normal
+48,14,117,30.6,35,1,0,Credential abuse
+4,7,266,36.2,3,0,0,Normal
+1,8,160,183.6,0,0,0,Normal
+3,6,161,4053.1,8,0,1,Data transfer anomaly
+1,3,225,265.3,5,1,0,Normal
+1,6,277,129.5,35,0,0,Normal
+6,8,258,234.4,26,0,1,Normal
+31,11,116,146.3,2,0,1,Credential abuse
+0,3,68,119.5,23,0,0,Normal
+6,1,164,284.6,357,0,0,Normal
+0,7,254,183.8,28,0,0,Normal
+54,24,266,204.0,28,1,0,Credential abuse
+6,6,284,15.6,28,0,0,Normal
+44,37,294,28.2,34,1,1,Credential abuse
+2,1,148,252.0,15,0,0,Normal
+5,7,309,15.3,324,0,1,Normal
+1,2,834,173.8,18,0,0,Normal
+17,30,100,9.7,3,0,1,Credential abuse
+0,4,130,6052.5,15,1,1,Data transfer anomaly
+7,1,216,203.1,1,0,0,Normal
+2,5,298,130.8,5,0,0,Normal
+2,4,283,304.9,35,0,1,Normal
+4,58,1789,20.2,262,0,0,Traffic anomaly
+0,3,281,180.6,19,1,0,Normal
+48,20,115,195.7,20,0,0,Credential abuse
+49,27,115,147.7,21,0,1,Credential abuse
+7,7,283,26.9,4,0,0,Normal
+1,6,200,265.0,22,0,0,Normal
+1,8,197,11485.0,28,0,0,Data transfer anomaly
+4,36,379,313.7,245,1,0,Traffic anomaly
+44,42,299,160.6,10,1,1,Credential abuse
+4,4,275,233.5,17,0,0,Normal
+62,30,9,300.2,3,1,0,Credential abuse
+0,4,32,89.7,26,0,0,Normal
+1,4,224,306.5,15,0,0,Normal
+0,6,1064,79.8,30,0,0,Normal
+1,14,1895,200.5,365,1,1,Traffic anomaly
+43,7,234,2564.2,27,1,1,Credential abuse
+0,8,204,149.1,27,0,0,Normal
+0,8,272,10828.5,12,0,1,Data transfer anomaly
+4,20,223,154.6,28,0,1,Normal
+5,5,306,283.4,9,0,0,Normal
+0,3,37,76.7,35,0,0,Normal
+3,2,182,61.4,30,0,0,Normal
+5,1,222,105.8,6,0,0,Normal
+29,28,327,69.0,30,1,1,Credential abuse
+1,6,23,177.9,9,0,1,Normal
+0,32,1741,64.1,612,0,0,Traffic anomaly
+2,5,59,7.7,8,0,0,Normal
+4,8,130,14666.8,23,0,0,Data transfer anomaly
+2,3,105,62.1,24,0,0,Normal
+58,21,282,94.8,9,0,0,Credential abuse
+3,2,248,13289.2,4,1,0,Data transfer anomaly
+5,8,261,152.1,25,0,0,Normal
+3,8,128,127.3,19,0,0,Normal
+4,15,2255,240.8,569,0,0,Traffic anomaly
+7,7,217,118.2,31,0,0,Normal
+1,6,50,95.0,32,0,0,Normal
+1,2,44,5240.5,34,0,1,Data transfer anomaly
+2,5,12,246.7,18,0,0,Normal
+0,8,270,316.6,9,0,0,Normal
+3,8,244,109.7,5,0,1,Normal
+16,23,238,273.1,1,0,1,Credential abuse
+8,48,1685,136.8,646,0,0,Traffic anomaly
+5,7,203,66.1,25,1,0,Normal
+7,5,55,55.7,35,0,0,Normal
+3,2,205,91.5,14,0,0,Normal
+0,3,175,275.2,26,0,0,Normal
+1,7,113,42.4,13,0,0,Normal
+4,4,265,229.7,29,0,1,Normal
+6,4,277,105.9,31,0,0,Normal
+7,6,160,125.8,11,0,1,Normal
+6,3,299,31.5,2,0,0,Normal
+31,8,119,290.9,26,0,1,Credential abuse
+2,5,114,162.4,29,1,0,Normal
+5,7,107,127.5,0,0,0,Normal
+36,12,244,22.8,35,1,1,Credential abuse
+1,11,1469,40.6,202,0,0,Traffic anomaly
+0,4,234,223.3,33,0,0,Normal
+4,8,34,191.8,3,0,0,Normal
+3,4,54,6.1,1,0,0,Normal
+28,24,93,232.0,2,1,1,Credential abuse
+6,2,126,69.2,22,0,1,Normal
+3,27,120,22.1,17,0,0,Normal
+7,2,282,253.4,10,0,1,Normal
+12,25,178,56.9,20,1,0,Credential abuse
+3,1,127,7.8,7,0,0,Normal
+10,19,199,160.1,12,0,0,Credential abuse
+49,22,150,102.3,2,0,1,Credential abuse
+3,1,135,256.7,14,0,0,Normal
+0,2,259,23.3,12,1,0,Normal
+2,4,128,162.9,27,0,0,Normal
+2,4,163,92.0,28,0,1,Normal
+5,7,201,54.5,28,0,0,Normal
+7,1,203,137.3,5,0,0,Normal
+2,5,202,148.9,29,0,0,Normal
+7,4,87,293.2,0,1,0,Normal
+6,7,199,123.5,19,0,0,Normal
+1,7,297,52.8,27,0,0,Normal
+7,6,1292,208.6,27,0,0,Normal
+50,14,141,194.1,9,1,0,Credential abuse
+6,2,273,10516.2,27,0,1,Data transfer anomaly
+6,2,63,203.9,22,0,0,Normal
+34,37,94,261.4,0,1,1,Credential abuse
+2,3,109,156.2,32,0,0,Normal
+0,3,106,83.7,26,0,0,Normal
+23,34,1539,121.5,17,1,0,Credential abuse
+0,2,116,14447.9,0,0,1,Data transfer anomaly
+32,43,183,319.8,15,1,1,Credential abuse
+7,7,79,9.2,7,0,0,Normal
+5,10,1669,219.9,62,0,0,Traffic anomaly
+5,54,2102,194.6,532,0,0,Traffic anomaly
+1,74,480,194.7,175,0,0,Traffic anomaly
+7,3,236,305.7,30,0,0,Normal
+65,28,230,317.9,1,0,1,Credential abuse
+1,3,281,203.1,31,1,0,Normal
+1,6,201,14508.9,24,1,1,Data transfer anomaly
+1,2,182,237.2,12,0,1,Normal
+6,64,1659,20.7,418,0,0,Traffic anomaly
+2,4,62,12325.0,34,1,1,Data transfer anomaly
+4,3,25,192.0,19,0,0,Normal
+7,29,1212,94.0,275,1,0,Traffic anomaly
+2,8,208,96.4,10,0,0,Normal
+52,39,208,23.9,18,1,1,Credential abuse
+0,5,242,209.8,8,0,0,Normal
+3,1,193,232.6,6,0,0,Normal
+6,3,36,14713.0,30,0,0,Data transfer anomaly
+19,45,25,38.9,25,0,0,Credential abuse
+13,11,203,88.8,28,1,0,Credential abuse
+7,5,56,254.4,11,0,0,Normal
+2,2,174,21.3,549,0,0,Normal
+7,25,1199,268.0,165,0,0,Traffic anomaly
+2,1,292,143.7,20,0,1,Normal
+4,1,51,313.6,32,0,0,Normal
+0,4,161,8221.2,33,0,1,Data transfer anomaly
+5,4,58,4810.8,2,0,0,Data transfer anomaly
+5,5,73,233.6,27,1,0,Normal
+6,8,50,3414.8,27,1,1,Data transfer anomaly
+9,42,222,263.1,20,1,1,Credential abuse
+17,18,176,205.2,23,1,1,Credential abuse
+1,2,1434,168.9,19,0,0,Normal
+4,5,319,32.6,3,0,0,Normal
+6,8,311,41.7,0,0,0,Normal
+4,1,197,226.7,15,0,0,Normal
+5,8,265,92.5,27,0,0,Normal
+1,5,216,246.8,5,0,1,Normal
+0,2,154,177.8,31,0,1,Normal
+47,16,262,165.3,34,0,0,Credential abuse
+51,37,278,219.2,2,0,1,Credential abuse
+5,1,224,159.1,10,0,1,Normal
+1,5,161,155.1,16,0,0,Normal
+4,1,245,285.7,31,1,1,Normal
+1,1,187,285.0,11,0,1,Normal
+2,7,71,292.3,0,0,0,Normal
+4,6,227,285.6,34,0,1,Normal
+2,35,803,239.3,239,0,0,Traffic anomaly
+6,6,24,52.1,12,0,0,Normal
+7,8,73,104.6,25,0,0,Normal
+1,2,18,41.2,22,0,0,Normal
+13,31,313,236.2,27,1,1,Credential abuse
+1,5,134,213.6,27,0,0,Normal
+10,21,310,201.6,9,0,0,Credential abuse
+22,25,202,130.9,19,1,1,Credential abuse
+1,5,194,90.5,22,0,0,Normal
+0,1,172,68.6,30,0,0,Normal
+7,6,179,98.1,6,0,0,Normal
+5,6,309,169.7,23,0,0,Normal
+1,3,330,237.9,7,1,0,Normal
+3,70,1177,24.9,591,0,0,Traffic anomaly
+3,7,289,228.0,35,0,0,Normal
+25,48,255,134.7,32,1,0,Credential abuse
+7,61,1462,140.6,256,0,0,Traffic anomaly
+3,1,270,146.3,33,0,0,Normal
+1,3,122,15.6,15,0,0,Normal
+2,5,34,205.9,15,0,1,Normal
+65,43,50,302.9,35,1,0,Credential abuse
+5,4,151,57.4,1,0,0,Normal
+1,51,1450,278.5,253,0,0,Traffic anomaly
+6,21,2381,74.9,230,0,0,Traffic anomaly
+2,30,1077,157.5,448,0,1,Traffic anomaly
+2,2,226,79.2,25,0,0,Normal
+1,15,891,7.6,299,0,0,Traffic anomaly
+0,1,62,174.0,21,0,1,Normal
+25,44,165,106.8,303,1,1,Credential abuse
+6,3,8,292.0,1,0,0,Normal
+6,2,259,55.1,7,0,0,Normal
+5,2,192,295.5,5,0,0,Normal
+2,7,84,285.9,19,0,0,Normal
+7,6,143,259.6,4,0,0,Normal
+2,12,1490,125.6,193,0,1,Traffic anomaly
+5,27,1357,136.2,437,0,0,Traffic anomaly
+7,4,204,27.7,26,0,0,Normal
+1,4,193,1.9,1,0,0,Normal
+5,6,79,95.0,9,0,0,Normal
+3,4,36,239.3,7,0,0,Normal
+6,6,35,224.7,4,0,0,Normal
+2,2,133,25.6,26,0,1,Normal
+26,33,218,231.5,28,1,0,Credential abuse
+6,7,240,177.8,16,0,0,Normal
+2,5,55,2020.6,8,0,0,Normal
+59,27,252,100.9,25,0,1,Credential abuse
+5,1,384,91.0,34,0,1,Normal
+0,4,190,28.1,2,0,0,Normal
+0,6,152,9861.6,32,0,0,Data transfer anomaly
+2,1,308,254.9,30,0,0,Normal
+7,2,328,30.8,14,0,0,Normal
+2,65,513,251.5,441,0,0,Traffic anomaly
+1,3,298,11599.9,31,0,1,Data transfer anomaly
+7,2,240,5736.4,18,1,1,Data transfer anomaly
+7,5,234,208.4,8,0,0,Normal
+4,7,217,274.4,8,0,0,Normal
+1,7,267,144.6,2,0,0,Normal
+0,3,61,93.7,10,0,0,Normal
+1,20,1088,150.4,155,0,0,Traffic anomaly
+6,4,213,3543.8,20,1,0,Data transfer anomaly
+7,3,1617,103.1,2,0,0,Normal
+7,4,35,68.5,1,0,0,Normal
+63,30,43,88.4,5,1,0,Credential abuse
+1,63,2322,308.3,531,0,0,Traffic anomaly
+6,35,668,125.1,637,0,0,Traffic anomaly
+5,1,85,287.0,9,0,0,Normal
+45,10,238,301.9,8,1,0,Credential abuse
+8,27,118,112.0,12,0,1,Credential abuse
+1,8,241,133.1,22,0,0,Normal
+1,65,1912,137.7,336,0,1,Traffic anomaly
+14,9,325,300.2,6,0,0,Credential abuse
+1,8,265,186.4,2,0,0,Normal
+6,69,1601,274.2,450,0,0,Traffic anomaly
+4,5,143,99.1,26,0,1,Normal
+0,3,199,269.2,33,0,0,Normal
+6,4,292,1200.5,12,1,0,Data transfer anomaly
+2,7,170,166.0,27,0,0,Normal
+6,5,291,51.7,20,0,1,Normal
+54,12,324,226.7,5,0,0,Credential abuse
+3,5,107,171.8,15,0,0,Normal
+0,5,50,299.3,1,0,0,Normal
+1,2,80,91.1,11,1,0,Normal
+6,19,1211,254.7,474,1,0,Traffic anomaly
+7,3,100,96.3,11,0,0,Normal
+5,6,255,318.4,34,1,0,Normal
+0,1,273,164.2,9,0,0,Normal
+2,4,50,233.2,8,0,0,Normal
+4,8,261,140.1,25,0,0,Normal
+4,72,2125,187.2,501,0,1,Traffic anomaly
+48,8,318,123.2,12,1,0,Credential abuse
+6,5,317,264.7,33,0,1,Normal
+2,6,133,24.2,23,0,0,Normal
+0,6,117,149.5,20,0,0,Normal
+51,31,295,89.7,4,1,1,Credential abuse
+41,59,1318,135.4,635,0,0,Traffic anomaly
+0,77,510,42.8,390,1,0,Traffic anomaly
+1,7,162,88.6,22,0,0,Normal
+14,5,240,158.4,7,1,0,Credential abuse
+6,4,95,521.9,23,1,0,Data transfer anomaly
+0,5,46,85.1,24,0,1,Normal
+2,6,83,241.2,26,0,0,Normal
+7,8,151,103.7,30,0,0,Normal
+3,4,47,25.0,31,1,1,Normal
+3,49,2209,109.6,202,0,0,Traffic anomaly
+2,4,194,124.0,28,0,0,Normal
+4,7,92,219.9,6,0,0,Normal
+7,3,144,10.1,33,0,0,Normal
+6,4,85,127.6,27,0,1,Normal
+6,7,107,94.8,25,0,0,Normal
+1,1,135,306.9,14,0,0,Normal
+1,5,123,282.5,25,0,1,Normal
+4,46,362,55.6,141,0,0,Traffic anomaly
+7,5,130,7073.4,4,0,0,Data transfer anomaly
+4,2,95,217.7,0,0,0,Normal
+3,8,64,15.4,1,0,0,Normal
+2,3,56,32.9,21,0,0,Normal
+7,5,194,147.3,22,0,0,Normal
+22,13,146,219.8,1,1,1,Credential abuse
+14,21,113,238.5,12,0,0,Credential abuse
+2,5,186,284.3,25,0,0,Normal
+5,2,229,254.7,22,0,0,Normal
+26,8,1214,309.4,35,0,1,Credential abuse
+7,5,10,138.3,0,1,1,Normal
+2,47,1246,46.5,77,0,0,Traffic anomaly
+6,7,212,309.4,6,0,0,Normal
+6,6,304,45.4,12,0,0,Normal
+4,8,287,59.5,27,1,0,Normal
+5,8,189,137.4,26,0,0,Normal
+6,2,79,197.3,19,0,0,Normal
+41,33,209,41.2,0,0,1,Credential abuse
+1,6,312,13025.8,18,0,1,Data transfer anomaly
+48,13,295,237.2,31,1,1,Credential abuse
+7,7,66,22.4,9,0,1,Normal
+7,7,36,296.4,19,0,0,Normal
+4,40,1049,40.3,568,0,1,Traffic anomaly
+7,8,156,93.3,6,0,0,Normal
+1,8,221,260.5,9,1,0,Normal
+4,1,325,142.8,22,0,0,Normal
+2,6,264,274.0,32,0,0,Normal
+2,3,188,210.2,21,0,0,Normal
+4,33,2426,293.3,583,0,0,Traffic anomaly
+39,34,42,15.3,10,1,1,Credential abuse
+3,2,97,1386.6,24,1,1,Data transfer anomaly
+5,1,97,103.4,28,0,0,Normal
+4,8,232,217.6,14,0,1,Normal
+3,10,1822,8.7,462,0,0,Traffic anomaly
+5,55,1810,159.3,617,0,0,Traffic anomaly
+7,76,1571,121.0,148,0,1,Traffic anomaly
+5,1,122,263.0,18,0,0,Normal
+2,5,46,171.5,15,0,0,Normal
+0,2,306,151.2,16,0,1,Normal
+0,3,112,175.5,21,0,0,Normal
+1,1,185,314.0,490,0,0,Normal
+4,1,61,7399.0,32,0,0,Data transfer anomaly
+0,4,281,8488.8,24,0,1,Data transfer anomaly
+6,3,67,140.7,23,0,0,Normal
+1,53,124,132.8,34,0,0,Normal
+0,3,232,58.6,2,0,0,Normal
+2,7,253,3445.3,4,0,0,Data transfer anomaly
+7,44,1656,249.9,599,0,0,Traffic anomaly
+6,8,151,26.0,8,0,0,Normal
+1,6,80,12.4,15,0,0,Normal
+7,1,146,89.7,393,0,0,Normal
+6,7,235,15.2,13,0,0,Normal
+59,41,21,291.3,21,1,1,Credential abuse
+37,31,63,177.5,18,1,0,Credential abuse
+6,8,129,43.1,0,0,0,Normal
+4,6,300,11834.3,17,0,0,Data transfer anomaly
+5,5,99,142.6,1,0,0,Normal
+3,7,37,185.9,5,0,0,Normal
+2,5,149,83.8,31,0,0,Normal
+45,24,527,209.8,11,1,0,Credential abuse
+5,1,315,75.9,6,1,0,Normal
+5,6,220,23.8,27,0,1,Normal
+5,15,1541,151.1,198,0,1,Traffic anomaly
+3,6,269,229.3,32,0,0,Normal
+0,3,203,244.3,5,0,0,Normal
+6,2,278,255.6,30,0,0,Normal
+4,4,176,78.5,23,0,0,Normal
+49,34,193,26.4,35,0,1,Credential abuse
+2,4,216,216.0,8,0,0,Normal
+6,7,266,314.7,31,0,0,Normal
+0,22,867,134.5,79,0,0,Traffic anomaly
+2,2,75,165.3,33,0,0,Normal
+3,5,68,108.4,21,0,0,Normal
+5,8,217,202.2,27,0,0,Normal
+1,3,11,190.3,23,0,0,Normal
+4,2,126,95.9,21,1,0,Normal
+6,5,173,123.5,11,0,1,Normal
+3,7,273,2174.9,20,1,1,Data transfer anomaly
+4,2,126,213.6,9,1,0,Normal
+0,4,11,156.8,1,0,0,Normal
+7,3,240,95.1,7,0,0,Normal
+7,5,52,5596.6,17,0,1,Data transfer anomaly
+5,5,240,202.2,32,0,1,Normal
+0,7,59,10069.4,33,1,0,Data transfer anomaly
+2,7,120,215.8,16,0,0,Normal
+2,4,53,304.3,13,1,1,Normal
+2,1,222,220.5,24,0,0,Normal
+2,5,126,280.1,31,0,0,Normal
+4,2,120,36.8,18,0,0,Normal
+2,8,171,211.7,22,0,0,Normal
+7,7,128,10.2,17,0,0,Normal
+5,5,170,8010.1,28,0,0,Normal
+0,5,237,131.7,10,0,0,Normal
+5,3,317,10703.8,1,0,0,Data transfer anomaly
+53,18,282,64.3,10,1,1,Credential abuse
+3,1,26,270.7,33,0,0,Normal
+4,1,125,202.5,15,1,0,Normal
+6,3,146,276.0,4,1,0,Normal
+0,3,56,235.7,25,0,0,Normal
+0,5,148,147.4,6,0,0,Normal
+1,4,216,180.0,30,0,0,Normal
+7,29,198,244.3,6,0,0,Normal
+1,5,178,46.9,5,1,1,Normal
+3,2,80,129.6,30,0,0,Normal
+7,5,218,100.4,21,0,1,Normal
+0,5,115,241.9,31,0,0,Normal
+7,2,61,136.8,4,0,0,Normal
+18,44,232,278.4,7,0,1,Credential abuse
+6,1,159,38.5,18,0,0,Normal
+5,3,80,93.6,13,0,0,Normal
+38,4,115,299.6,8,1,1,Credential abuse
+0,5,104,1339.1,6,1,1,Data transfer anomaly
+3,6,329,5.5,12,0,0,Normal
+4,6,327,245.7,16,0,0,Normal
+1,4,151,57.9,6,0,0,Normal
+4,8,115,54.6,14,0,1,Normal
+2,8,8,104.1,3,0,0,Normal
+4,2,131,179.7,24,0,0,Normal
+5,28,2140,269.7,618,0,0,Traffic anomaly
+62,33,293,288.0,22,0,1,Credential abuse
+20,4,199,58.1,0,0,1,Credential abuse
+0,5,25,10697.0,30,1,1,Data transfer anomaly
+7,46,259,56.4,34,0,1,Normal
+11,24,222,267.1,7,1,0,Credential abuse
+0,6,170,287.4,10,0,0,Normal
+6,7,39,21.7,32,0,0,Normal
+3,7,96,203.7,0,0,0,Normal
+1,8,53,38.1,5,0,1,Normal
+23,23,13,70.4,23,0,0,Credential abuse
+2,5,35,122.0,18,0,1,Normal
+3,5,1185,57.5,18,0,0,Normal
+7,3,26,303.9,24,0,0,Normal
+4,4,183,224.2,32,0,0,Normal
+3,5,119,150.2,2,0,0,Normal
+7,6,198,180.8,2,0,1,Normal
+2,7,251,2817.9,6,0,1,Data transfer anomaly
+38,29,250,267.1,16,1,0,Credential abuse
+1,31,1581,247.9,581,0,1,Traffic anomaly
+2,3,178,11592.7,3,0,0,Data transfer anomaly
+2,4,96,97.1,5,0,0,Normal
+33,17,10,153.3,22,0,0,Credential abuse
+26,31,73,102.6,8,0,0,Credential abuse
+60,4,319,57.8,15,0,0,Credential abuse
+49,15,104,15.1,19,1,1,Credential abuse
+0,69,688,58.3,399,0,0,Traffic anomaly
+6,1,90,102.8,32,0,0,Normal
+6,7,35,12193.7,16,0,0,Data transfer anomaly
+13,13,99,313.9,34,1,0,Credential abuse
+7,7,32,149.3,2,0,0,Normal
+5,5,225,4338.3,18,1,1,Data transfer anomaly
+8,2,190,234.5,34,0,0,Normal
+60,37,148,111.2,29,1,1,Credential abuse
+1,7,270,313.7,5,0,0,Normal
+2,5,48,268.0,27,0,0,Normal
+3,1,199,11317.0,13,1,0,Data transfer anomaly
+16,21,147,2.6,13,1,0,Credential abuse
+3,4,17,227.2,14,1,0,Normal
+6,54,2170,125.1,200,1,0,Traffic anomaly
+13,44,207,82.6,378,1,0,Credential abuse
+5,8,247,10.4,10,0,0,Normal
+4,25,747,120.7,450,0,0,Traffic anomaly
+4,3,89,3618.3,25,1,0,Data transfer anomaly
+36,14,123,275.0,31,0,1,Credential abuse
+5,8,96,219.0,6,0,0,Normal
+0,4,78,195.5,32,0,0,Normal
+5,4,93,780.6,30,0,1,Data transfer anomaly
+3,3,242,118.7,15,0,0,Normal
+4,2,23,67.0,29,0,0,Normal
+2,8,264,205.6,21,0,0,Normal
+63,28,24,218.6,26,1,1,Credential abuse
+60,6,232,154.4,3,1,0,Credential abuse
+58,11,61,47.6,16,0,1,Credential abuse
+3,8,115,85.4,21,0,1,Normal
+3,5,183,95.2,28,0,0,Normal
+0,3,83,167.4,1,0,0,Normal
+2,5,251,228.5,18,0,0,Normal
+8,20,124,9.9,13,1,1,Credential abuse
+7,3,184,206.4,32,0,0,Normal
+2,8,97,155.4,24,1,0,Normal
+3,3,150,195.2,7,0,0,Normal
+0,4,111,5244.4,2,0,1,Data transfer anomaly
+19,45,236,181.8,15,0,1,Credential abuse
+4,5,54,238.1,4,0,1,Normal
+3,8,245,32.3,3,0,0,Normal
+1,8,109,9472.5,13,0,0,Normal
+7,4,309,258.0,29,0,0,Normal
+2,6,267,155.2,18,0,0,Normal
+4,5,328,141.4,11,0,0,Normal
+2,3,41,243.6,19,1,0,Normal
+57,37,63,244.3,13,1,0,Credential abuse
+2,6,88,62.2,25,0,0,Normal
+7,7,145,74.0,16,0,0,Normal
+5,6,169,608.4,27,0,0,Normal
+2,8,148,7.2,12,0,0,Normal
+5,7,203,104.9,35,0,0,Normal
+4,2,46,78.6,20,0,0,Normal
+0,7,257,5436.2,24,1,1,Data transfer anomaly
+1,6,219,264.0,9,0,0,Normal
+5,5,293,170.4,18,0,1,Normal
+5,68,1833,239.4,386,0,0,Traffic anomaly
+4,5,317,6667.7,1,0,0,Data transfer anomaly
+5,1,297,140.5,2,0,0,Normal
+4,6,42,235.3,5,0,0,Normal
+1,65,1484,208.4,521,0,0,Traffic anomaly
+2,6,45,11209.1,21,0,0,Data transfer anomaly
+6,1,12,72.8,27,0,0,Normal
+7,49,1093,296.2,40,0,1,Traffic anomaly
+5,30,2087,278.7,322,0,1,Traffic anomaly
+5,1,78,819.9,28,0,0,Data transfer anomaly
+7,7,109,66.6,24,0,1,Normal
+1,3,115,39.4,31,0,0,Normal
+3,2,267,8837.5,16,0,0,Normal
+1,6,192,302.7,4,0,0,Normal
+1,7,249,1110.1,159,1,0,Data transfer anomaly
+7,1,39,191.2,13,0,0,Normal
+2,7,96,56.7,33,0,0,Normal
+1,3,23,159.7,19,0,0,Normal
+34,6,177,10.1,30,1,0,Credential abuse
+1,1,186,287.2,5,0,1,Normal
+6,8,76,274.4,0,0,0,Normal
+5,2,252,158.2,12,0,0,Normal
+1,2,214,91.1,6,0,0,Normal
+7,5,75,105.6,23,0,0,Normal
+6,1,109,313.5,0,0,1,Normal
+5,1,300,154.4,22,0,0,Normal
+3,8,326,84.8,28,0,0,Normal
+5,3,138,1854.1,31,0,0,Data transfer anomaly
+6,25,1561,41.3,174,0,0,Traffic anomaly
+6,2,266,59.3,32,0,0,Normal
+5,3,296,275.3,33,1,0,Normal
+22,13,89,32.9,10,1,0,Credential abuse
+0,7,159,125.3,33,0,0,Normal
+4,1,46,81.2,35,0,1,Normal
+1,1,218,45.8,30,0,0,Normal
+3,7,89,5548.4,25,0,1,Data transfer anomaly
+2,4,235,46.4,17,0,1,Normal
+1,8,126,211.7,19,0,0,Normal
+5,5,28,122.7,16,0,0,Normal
+7,56,1338,167.8,551,0,0,Traffic anomaly
+6,1,61,13613.8,17,1,0,Data transfer anomaly
+5,2,14,33.3,31,0,0,Normal
+50,28,295,194.5,24,1,1,Credential abuse
+65,42,68,309.4,15,1,1,Credential abuse
+7,8,301,276.4,2,0,0,Normal
+0,13,2220,58.7,304,1,0,Traffic anomaly
+48,20,149,143.3,3,0,1,Credential abuse
+5,52,1790,250.1,596,0,0,Traffic anomaly
+3,73,1112,33.3,436,0,0,Traffic anomaly
+7,51,415,258.1,159,0,0,Traffic anomaly
+4,3,211,198.3,4,0,1,Normal
+6,59,774,229.4,345,0,1,Traffic anomaly
+5,4,234,4433.6,15,0,1,Data transfer anomaly
+3,8,118,47.4,18,0,1,Normal
+6,59,1421,60.4,417,0,0,Traffic anomaly
+5,6,128,103.1,22,1,0,Normal
+3,23,1283,313.9,401,0,0,Traffic anomaly
+45,31,145,6149.0,3,1,0,Credential abuse
+5,8,83,21.3,22,1,0,Normal
+0,8,228,7028.2,8,0,1,Data transfer anomaly
+6,3,1203,313.7,20,0,0,Normal
+1,2,279,133.0,10,0,0,Normal
+14,29,23,208.2,31,1,0,Credential abuse
+7,3,183,59.4,19,0,0,Normal
+2,5,213,65.0,22,0,0,Normal
+18,4,318,3368.9,35,0,1,Credential abuse
+5,54,747,61.1,203,0,1,Traffic anomaly
+7,3,267,48.5,28,1,1,Normal
+1,5,157,1900.9,11,1,1,Data transfer anomaly
+7,7,237,302.1,35,1,0,Normal
+7,4,214,12248.7,3,0,0,Data transfer anomaly
+1,6,277,180.6,34,0,0,Normal
+2,8,109,94.5,27,0,0,Normal
+5,8,320,125.0,31,0,0,Normal
+11,38,53,99.0,34,1,0,Credential abuse
+0,7,268,168.2,11,0,0,Normal
+2,4,171,24.3,13,0,0,Normal
+6,4,67,295.9,0,0,0,Normal
+2,7,124,119.6,25,1,1,Normal
+60,30,112,300.9,17,1,0,Credential abuse
+4,38,638,221.9,162,0,0,Traffic anomaly
+7,2,101,10357.2,10,1,0,Data transfer anomaly
+4,2,69,127.0,12,0,0,Normal
+15,8,253,35.9,14,1,0,Normal
+5,8,81,142.0,2,0,0,Normal
+5,32,1784,5.5,518,0,0,Traffic anomaly
+20,25,86,303.0,32,0,1,Credential abuse
+3,5,293,52.4,35,0,1,Normal
+36,3,172,119.1,9,0,0,Normal
+6,2,122,244.1,2,0,1,Normal
+6,5,323,5471.9,15,0,0,Data transfer anomaly
+5,4,81,92.5,11,0,0,Normal
+0,7,161,46.9,29,0,0,Normal
+2,6,114,7031.1,26,0,0,Data transfer anomaly
+54,43,133,70.2,12,1,1,Credential abuse
+5,48,2038,126.3,97,0,0,Traffic anomaly
+2,7,272,138.7,28,1,1,Normal
+2,7,302,250.4,12,0,0,Normal
+21,10,320,298.6,33,0,1,Credential abuse
+5,50,2179,238.2,531,0,1,Traffic anomaly
+4,2,295,52.0,9,0,1,Normal
+7,5,135,5200.9,9,0,1,Normal
+0,6,233,187.6,11,0,1,Normal
+51,29,51,283.8,4,0,1,Credential abuse
+3,6,157,7648.6,5,0,1,Data transfer anomaly
+4,4,270,90.4,33,0,1,Normal
+3,5,142,144.2,27,0,0,Normal
+32,16,1427,11.0,0,0,1,Credential abuse
+5,7,216,226.6,8,0,0,Normal
+4,2,238,294.1,5,0,0,Normal
+47,3,62,12111.2,11,0,0,Data transfer anomaly
+1,23,849,200.7,102,0,0,Traffic anomaly
+1,3,54,230.1,5,1,0,Normal
+1,7,172,200.5,12,0,1,Normal
+13,15,155,234.4,3,0,1,Credential abuse
+3,2,46,61.0,20,0,0,Normal
+4,40,2523,205.3,52,0,0,Traffic anomaly
+4,5,90,1328.9,4,1,0,Data transfer anomaly
+7,1,53,14407.8,23,0,1,Data transfer anomaly
+7,6,263,96.8,31,0,0,Normal
+0,6,217,149.3,29,0,0,Normal
+7,8,86,46.3,24,0,1,Normal
+2,7,195,5.5,11,0,0,Normal
+7,3,146,108.6,1,0,1,Normal
+4,30,2346,156.2,106,0,0,Traffic anomaly
+5,8,319,93.3,15,0,0,Normal
+4,3,181,202.1,27,0,0,Normal
+5,3,197,181.3,30,1,0,Normal
+5,4,168,203.2,30,0,0,Normal
+3,3,172,250.3,14,0,0,Normal
+7,1,168,164.0,6,0,1,Normal
+7,5,42,144.4,12,0,0,Normal
+0,71,948,72.2,324,0,0,Traffic anomaly
+5,4,104,306.5,7,0,1,Normal
+4,4,200,135.9,0,0,1,Normal
+6,2,196,149.3,9,0,0,Normal
+5,2,148,146.4,12,0,0,Normal
+0,2,34,277.8,35,0,1,Normal
+0,7,173,127.2,20,0,0,Normal
+0,1,75,159.4,4,0,1,Normal
+33,38,190,108.9,26,1,1,Credential abuse
+51,39,237,51.7,16,1,0,Credential abuse
+0,4,127,304.0,8,0,0,Normal
+37,6,260,8.5,26,1,0,Credential abuse
+2,7,116,4544.6,0,0,1,Data transfer anomaly
+4,6,108,105.3,16,0,0,Normal
+6,4,102,36.9,24,0,0,Normal
+4,4,311,261.9,23,0,0,Normal
+4,4,269,5308.7,0,0,1,Data transfer anomaly
+6,3,259,154.2,18,0,0,Normal
+1,1,23,198.5,0,0,0,Normal
+2,2,35,118.4,12,0,0,Normal
+0,5,25,287.6,19,0,0,Normal
+3,2,23,10996.0,30,0,1,Data transfer anomaly
+0,8,40,234.3,9,0,0,Normal
+6,8,1453,56.8,0,0,1,Normal
+7,4,144,8.8,17,0,1,Normal
+0,16,934,304.7,417,0,0,Traffic anomaly
+2,54,2017,232.7,223,0,0,Traffic anomaly
+5,5,83,260.7,31,0,0,Normal
+4,3,178,296.0,29,0,0,Normal
+5,3,314,14668.7,10,0,0,Data transfer anomaly
+1,31,1278,34.1,387,0,0,Traffic anomaly
+5,7,275,210.5,25,0,0,Normal
+40,10,240,50.7,12,1,0,Credential abuse
+6,5,247,173.9,6,0,1,Normal
+1,2,137,145.4,7,0,0,Normal
+38,44,206,120.6,19,0,1,Credential abuse
+5,6,23,82.6,30,0,0,Normal
+5,8,21,122.2,31,0,1,Normal
+3,2,1131,122.2,21,0,0,Normal
+7,30,2423,132.0,500,0,0,Traffic anomaly
+6,1,137,187.8,33,0,0,Normal
+4,6,226,36.0,9,0,1,Normal
+6,3,200,15.0,11,0,0,Normal
+7,2,59,53.5,8,0,0,Normal
+5,7,18,227.0,23,0,1,Normal
+6,2,41,28.8,22,0,0,Normal
+2,38,20,14949.4,11,1,1,Data transfer anomaly
+0,4,111,48.0,8,0,0,Normal
+0,2,276,213.4,33,1,0,Normal
+7,4,104,6093.3,30,0,1,Data transfer anomaly
+2,3,42,153.4,4,0,0,Normal
+5,60,463,130.6,242,1,0,Traffic anomaly
+6,8,318,9396.7,14,0,0,Data transfer anomaly
+9,30,314,167.3,31,1,1,Credential abuse
+0,6,150,126.5,29,0,0,Normal
+5,27,2272,10727.5,390,0,0,Traffic anomaly
+1,5,330,86.6,17,0,0,Normal
+5,4,297,10287.3,19,0,1,Data transfer anomaly
+2,5,105,220.2,23,0,0,Normal
+2,2,157,204.7,13,0,0,Normal
+7,6,133,5417.4,17,1,1,Data transfer anomaly
+6,1,42,61.3,16,0,0,Normal
+4,7,109,85.8,27,0,0,Normal
+17,2,79,58.8,23,0,0,Normal
+4,3,57,296.3,27,0,0,Normal
+5,5,153,138.1,14,0,0,Normal
+5,6,85,14511.1,20,0,1,Data transfer anomaly
+4,8,71,31.5,26,0,0,Normal
+3,5,62,2.0,19,0,0,Normal
+3,2,49,131.3,28,0,0,Normal
+58,37,285,245.1,13,1,1,Credential abuse
+7,4,198,47.1,4,0,0,Normal
+3,39,1904,113.7,525,0,0,Traffic anomaly
+32,5,239,228.5,1,1,0,Credential abuse
+4,6,125,86.8,16,0,1,Normal
+13,43,927,117.3,14,0,1,Credential abuse
+2,7,150,278.9,11,0,0,Normal
+1,1,301,209.8,11,0,0,Normal
+0,4,316,228.3,4,0,0,Normal
+7,6,99,49.7,11,0,1,Normal
+0,40,1854,44.0,632,0,0,Traffic anomaly
+7,3,64,1494.9,10,0,0,Normal
+7,7,289,173.7,25,0,0,Normal
+6,5,276,299.9,10,0,0,Normal
+5,5,67,2185.7,26,0,0,Normal
+6,3,238,277.0,8,0,0,Normal
+3,8,137,156.3,29,0,0,Normal
+0,4,82,287.2,6,0,1,Normal
+6,2,314,94.8,32,0,1,Normal
+1,41,1454,62.7,106,0,0,Traffic anomaly
+0,8,214,107.6,29,0,0,Normal
+1,74,625,139.3,202,1,0,Traffic anomaly
+7,5,81,46.4,12,1,0,Normal
+4,1,76,63.0,12,0,0,Normal
+4,4,8,317.1,10,0,0,Normal
+7,3,260,37.4,29,0,0,Normal
+7,5,303,179.2,21,0,0,Normal
+40,23,123,261.0,27,1,0,Credential abuse
+4,5,62,13264.9,35,0,1,Data transfer anomaly
+47,34,212,134.8,21,0,0,Credential abuse
+0,7,215,5306.6,9,1,1,Data transfer anomaly
+6,4,215,2849.2,15,1,1,Data transfer anomaly
+1,2,12,48.9,27,0,1,Normal
+2,20,1813,151.3,630,0,0,Traffic anomaly
+0,2,28,197.0,12,0,0,Normal
+4,5,323,268.0,266,0,0,Normal
+1,8,318,72.4,18,1,0,Normal
+58,23,268,98.7,25,0,1,Credential abuse
+16,13,38,188.5,7,0,1,Credential abuse
+3,8,230,131.8,35,0,0,Normal
+0,6,88,12862.1,22,1,1,Data transfer anomaly
+50,24,238,43.4,20,0,0,Credential abuse
+2,5,220,30.7,21,0,0,Normal
+59,43,100,134.3,0,1,1,Credential abuse
+3,77,1155,107.1,490,0,0,Traffic anomaly
+26,25,310,175.5,34,1,0,Credential abuse
+6,8,319,183.4,20,0,0,Normal
+4,4,304,3677.2,16,1,0,Data transfer anomaly
+4,73,1224,161.1,591,0,0,Traffic anomaly
+1,4,207,876.4,21,0,0,Normal
+24,30,58,42.4,16,1,1,Credential abuse
+4,5,285,221.6,4,1,1,Normal
+3,2,146,7731.7,7,0,0,Data transfer anomaly
+4,2,190,252.7,22,0,0,Normal
+0,2,40,52.8,21,0,0,Normal
+5,1,182,273.3,27,0,0,Normal
+3,8,308,239.5,4,0,0,Normal
+7,8,206,7039.8,23,1,1,Data transfer anomaly
+5,7,11,9102.1,29,1,1,Data transfer anomaly
+5,2,327,259.7,20,0,0,Normal
+1,1,161,213.1,8,0,0,Normal
+6,2,671,117.0,31,0,0,Normal
+1,3,276,193.3,6,0,1,Normal
+1,3,303,68.7,5,0,0,Normal
+1,5,290,1022.6,6,0,0,Normal
+0,3,43,31.1,0,0,0,Normal
+1,5,89,189.5,35,0,0,Normal
+1,1,248,70.7,8,0,0,Normal
+6,1,275,280.1,12,0,0,Normal
+45,22,278,94.4,8,1,0,Credential abuse
+52,12,8,312.9,25,1,0,Credential abuse
+3,3,28,10403.2,15,1,1,Data transfer anomaly
+3,2,15,132.9,21,0,1,Normal
+5,35,947,121.8,256,0,0,Traffic anomaly
+3,8,258,303.8,27,1,1,Normal
+0,8,276,93.2,26,0,0,Normal
+0,8,279,21.8,29,0,0,Normal
+9,19,207,87.0,30,0,1,Credential abuse
+2,2,145,231.1,33,0,1,Normal
+4,7,18,21.1,6,0,0,Normal
+43,30,278,2.1,1,1,1,Credential abuse
+4,7,136,223.0,17,0,0,Normal
+5,2,202,12930.9,12,0,1,Data transfer anomaly
+6,1,47,33.9,8,0,0,Normal
+1,2,288,141.8,8,0,1,Normal
+0,7,69,317.2,28,0,1,Normal
+42,14,314,8987.7,15,0,0,Credential abuse
+6,6,59,29.3,14,0,0,Normal
+5,8,292,223.0,1,0,0,Normal
+21,16,88,75.7,2,1,1,Credential abuse
+2,1,68,232.5,13,0,0,Normal
+6,57,493,266.9,590,0,1,Traffic anomaly
+6,65,1289,244.8,215,1,0,Traffic anomaly
+5,8,88,265.4,34,0,1,Normal
+7,5,169,84.0,13,0,0,Normal
+4,7,282,149.3,5,0,1,Normal
+3,2,294,13192.9,75,1,0,Data transfer anomaly
+1,6,276,172.5,16,0,0,Normal
+7,4,79,257.1,14,0,1,Normal
+49,2,172,148.0,17,0,0,Normal
+0,1,50,103.9,5,1,1,Normal
+5,1,330,239.8,1,0,0,Normal
+44,38,141,51.8,34,1,1,Credential abuse
+2,5,264,199.3,2,0,0,Normal
+0,1,9,212.2,281,0,0,Normal
+6,7,296,40.2,26,0,0,Normal
+0,6,166,583.4,24,0,0,Normal
+6,8,324,114.3,1,0,0,Normal
+2,42,2515,20.4,172,0,0,Traffic anomaly
+0,5,328,13260.6,11,1,1,Data transfer anomaly
+1,7,145,78.3,4,0,0,Normal
+16,27,160,51.6,15,0,0,Credential abuse
+4,2,244,279.6,24,0,0,Normal
+5,5,29,60.5,14,0,0,Normal
+3,1,51,150.9,19,0,0,Normal
+0,4,63,118.5,35,0,0,Normal
+2,8,320,266.3,3,0,0,Normal
+20,37,112,293.4,13,1,1,Credential abuse
+3,3,60,29.7,29,0,0,Normal
+3,4,311,30.2,12,0,1,Normal
+0,7,25,7796.1,5,1,0,Data transfer anomaly
+21,1,13,291.8,13,0,0,Normal
+1,70,2387,168.1,315,0,0,Traffic anomaly
+1,54,898,282.4,72,0,0,Traffic anomaly
+4,13,920,94.2,462,0,0,Traffic anomaly
+2,52,74,193.0,473,1,0,Traffic anomaly
+57,25,274,172.0,2,1,0,Credential abuse
+0,2,67,1063.4,27,0,1,Data transfer anomaly
+6,7,319,29.2,1,0,0,Normal
+3,5,182,8773.2,27,0,1,Data transfer anomaly
+2,4,276,266.2,18,0,1,Normal
+0,42,107,8456.7,15,1,0,Data transfer anomaly
+1,1,60,213.8,28,0,1,Normal
+1,5,154,184.1,1,0,0,Normal
+6,80,2218,183.7,136,0,0,Traffic anomaly
+5,7,299,80.2,21,0,0,Normal
+3,3,105,14550.6,14,0,1,Data transfer anomaly
+0,8,87,128.0,7,0,0,Normal
+50,42,166,180.2,14,0,0,Credential abuse
+0,5,9,287.2,26,0,1,Normal
+42,13,23,176.2,9,1,1,Credential abuse
+6,6,216,202.1,13,1,0,Normal
+24,16,278,101.1,21,0,1,Credential abuse
+4,5,328,287.8,1,0,1,Normal
+6,7,207,21.0,3,0,0,Normal
+1,4,321,107.8,1,1,1,Normal
+37,30,158,201.9,4,0,0,Credential abuse
+7,12,2378,46.8,496,0,0,Traffic anomaly
+2,1,237,283.5,25,0,0,Normal
+0,2,259,232.3,30,0,0,Normal
+1,5,19,127.7,33,0,0,Normal
+7,4,53,300.0,20,0,0,Normal
+6,1,247,14943.4,5,0,0,Data transfer anomaly
+3,7,129,264.2,20,0,0,Normal
+1,38,119,143.7,34,0,0,Normal
+2,7,158,2253.8,6,0,0,Normal
+1,7,248,171.4,9,0,0,Normal
+2,2,15,267.0,5,0,0,Normal
+1,72,2143,166.7,284,0,0,Traffic anomaly
+3,62,469,271.5,391,0,0,Traffic anomaly
+15,33,309,174.7,27,1,1,Credential abuse
+6,3,15,117.5,0,0,1,Normal
+3,6,175,216.0,5,0,0,Normal
+5,8,61,220.1,25,0,0,Normal
+2,15,2538,45.3,319,0,0,Traffic anomaly
+46,18,89,41.5,2,0,0,Credential abuse
+4,5,74,96.1,21,0,0,Normal
+1,5,185,145.1,34,0,0,Normal
+7,2,190,295.6,15,0,0,Normal
+2,1,323,5443.9,24,0,0,Normal
+6,3,327,184.3,27,0,0,Normal
+5,77,352,318.1,453,0,0,Traffic anomaly
+56,28,34,222.9,1,1,0,Credential abuse
+0,2,93,90.2,34,0,0,Normal
+2,7,243,190.4,12,0,0,Normal
+3,3,280,236.9,17,0,0,Normal
+1,6,215,3165.1,5,0,0,Data transfer anomaly
+5,7,93,310.0,10,0,0,Normal
+5,2,122,275.5,32,0,0,Normal
+7,5,205,303.9,35,0,0,Normal
+4,75,655,3.4,160,0,1,Traffic anomaly
+2,1,430,167.4,21,0,0,Normal
+1,6,158,145.7,20,0,1,Normal
+3,7,251,233.2,33,1,0,Normal
+0,5,363,223.4,6,0,0,Normal
+1,8,295,20.2,8,0,1,Normal
+5,7,91,285.0,21,0,0,Normal
+5,7,238,172.9,17,0,1,Normal
+5,5,285,202.7,27,0,0,Normal
+2,25,265,42.1,7,1,0,Credential abuse
+4,6,125,188.0,14,1,0,Normal
+1,76,1185,23.1,480,0,0,Traffic anomaly
+1,5,163,91.7,33,0,0,Normal
+7,3,263,11927.4,14,1,0,Data transfer anomaly
+12,37,271,315.1,10,1,0,Credential abuse
+5,10,1598,267.8,139,0,1,Traffic anomaly
+6,5,258,52.1,35,0,1,Normal
+1,8,98,252.0,22,0,0,Normal
+4,8,77,121.9,2,0,0,Normal
+7,33,2150,77.9,168,0,0,Traffic anomaly
+7,4,109,142.3,13,0,0,Normal
+0,6,101,14350.2,13,0,0,Data transfer anomaly
+4,4,291,176.7,15,0,0,Normal
+3,6,292,9829.0,17,0,0,Data transfer anomaly
+4,73,827,183.2,229,0,0,Traffic anomaly
+23,42,103,183.2,28,1,1,Credential abuse
+7,6,78,185.9,35,0,0,Normal
+1,3,194,127.7,3,0,1,Normal
+7,8,273,161.6,28,0,1,Normal
+61,6,102,76.5,34,1,1,Credential abuse
+1,6,64,3506.2,22,0,0,Data transfer anomaly
+2,3,308,240.0,1,1,1,Normal
+9,20,1211,263.6,556,0,0,Traffic anomaly
+2,3,67,67.1,7,0,0,Normal
+2,1,66,194.3,5,0,0,Normal
+0,2,324,11254.5,28,1,1,Data transfer anomaly
+3,1,158,645.1,27,0,1,Data transfer anomaly
+1,3,152,57.2,5,0,0,Normal
+26,28,12,184.9,20,1,0,Credential abuse
+8,17,202,268.8,4,0,0,Credential abuse
+7,64,1820,74.0,607,0,0,Traffic anomaly
+4,3,116,271.0,16,0,0,Normal
+7,1,224,40.3,10,0,0,Normal
+0,8,51,138.6,1,0,1,Normal
+1,6,171,84.3,10,0,0,Normal
+4,1,135,19.7,1,0,0,Normal
+7,6,224,285.9,19,0,0,Normal
+5,23,910,136.6,302,0,0,Traffic anomaly
+0,1,68,255.3,32,0,1,Normal
+18,31,59,144.3,17,1,0,Credential abuse
+5,53,599,48.3,43,0,1,Traffic anomaly
+1,4,35,148.4,14,0,0,Normal
+4,8,161,64.6,445,0,0,Normal
+5,8,226,225.4,16,0,1,Normal
+3,7,88,263.4,28,0,0,Normal
+2,2,188,187.7,33,0,1,Normal
+0,5,214,133.3,6,0,0,Normal
+9,45,236,188.7,29,1,1,Credential abuse
+4,1,169,80.5,4,0,1,Normal
+39,44,314,263.1,25,1,1,Credential abuse
+1,7,203,193.4,18,0,0,Normal
+7,5,33,155.7,17,0,0,Normal
+3,5,338,182.3,7,0,0,Normal
+2,1,117,12733.9,32,1,1,Data transfer anomaly
+23,27,56,272.0,34,0,0,Credential abuse
+7,3,65,27.6,28,0,0,Normal
+16,14,44,310.6,25,0,1,Credential abuse
+3,8,267,120.2,47,0,1,Normal
+5,8,55,265.4,412,0,0,Normal
+1,3,269,285.2,17,0,0,Normal
+2,8,208,1077.6,30,0,1,Data transfer anomaly
+6,32,2346,137.3,335,0,0,Traffic anomaly
+3,60,1094,113.9,344,0,0,Traffic anomaly
+6,5,320,9351.7,34,0,1,Data transfer anomaly
+0,3,295,108.8,24,0,0,Normal
+6,38,1439,175.4,592,0,0,Traffic anomaly
+56,37,231,44.8,16,1,0,Credential abuse
+54,19,161,24.6,7,1,0,Credential abuse
+3,53,657,75.2,299,0,0,Traffic anomaly
+1,7,178,249.7,1,0,0,Normal
+63,16,142,40.7,6,0,1,Credential abuse
+1,8,255,287.0,4,0,1,Normal
+0,1,213,148.3,35,0,0,Normal
+1,4,175,199.6,25,0,0,Normal
+27,9,324,176.3,19,1,0,Credential abuse
+0,71,1829,196.8,297,1,0,Traffic anomaly
+0,6,66,23.5,5,0,0,Normal
+6,4,223,101.3,26,0,0,Normal
+5,6,314,18.8,31,1,1,Normal
+2,5,279,310.8,16,0,0,Normal
+4,7,228,159.7,3,0,0,Normal
+4,13,2195,277.0,360,0,0,Traffic anomaly
+3,1,225,5997.3,23,0,1,Data transfer anomaly
+4,1,63,127.5,21,0,0,Normal
+6,3,103,38.8,9,0,0,Normal
+7,8,167,129.0,20,0,0,Normal
+1,2,198,291.5,32,0,0,Normal
+38,35,282,5.8,30,0,1,Credential abuse
+5,8,14,298.0,17,0,0,Normal
+2,7,46,48.0,7,0,1,Normal
+7,6,124,138.2,24,0,0,Normal
+2,6,143,303.4,11,0,1,Normal
+35,20,193,255.2,17,1,1,Credential abuse
+2,4,47,36.5,12,0,0,Normal
+7,47,1031,140.8,546,0,0,Traffic anomaly
+38,3,45,287.4,22,0,0,Normal
+3,39,1681,105.9,603,1,0,Traffic anomaly
+3,6,125,282.1,0,1,0,Normal
+61,31,210,141.5,32,1,1,Credential abuse
+5,5,142,5711.7,34,0,1,Data transfer anomaly
+40,36,172,77.9,7,0,0,Credential abuse
+6,71,778,20.4,325,0,0,Traffic anomaly
+42,28,127,12.6,5,0,1,Credential abuse
+3,8,91,167.3,15,0,1,Normal
+7,1,208,14758.5,217,0,1,Data transfer anomaly
+1,1,67,5.8,395,0,1,Normal
+6,2,31,291.3,32,0,0,Normal
+7,7,70,6033.1,5,1,1,Data transfer anomaly
+4,6,132,11888.8,5,0,1,Data transfer anomaly
+2,47,169,99.7,20,0,0,Normal
+0,52,1903,293.2,493,0,0,Traffic anomaly
+0,7,229,10077.5,24,0,1,Normal
+1,2,123,315.8,0,0,0,Normal
+20,31,29,167.8,0,1,1,Credential abuse
+6,3,206,194.6,0,0,0,Normal
+1,8,278,318.4,439,0,1,Normal
+7,2,299,146.0,24,1,0,Normal
+2,7,191,3167.5,33,0,1,Data transfer anomaly
+5,3,45,251.1,23,0,0,Normal
+7,5,54,215.0,8,0,0,Normal
+2,5,55,195.1,25,0,0,Normal
+7,6,270,188.5,28,1,0,Normal
+5,5,75,7522.9,35,1,0,Data transfer anomaly
+2,3,195,159.5,0,0,1,Normal
+6,4,183,131.8,3,0,1,Normal
+7,45,370,53.0,529,0,0,Traffic anomaly
+4,8,131,29.7,26,1,0,Normal
+5,1,254,11407.0,22,1,1,Data transfer anomaly
+2,8,63,314.0,5,0,0,Normal
+5,4,233,6530.1,8,0,1,Normal
+27,39,139,290.0,5,0,0,Credential abuse
+16,42,311,178.2,13,1,0,Credential abuse
+1,3,250,65.5,19,0,1,Normal
+47,29,140,107.0,9,1,1,Credential abuse
+5,8,139,168.2,15,0,0,Normal
+4,7,27,238.8,28,0,0,Normal
+4,4,288,13852.5,11,0,0,Data transfer anomaly
+2,1,177,107.5,28,0,0,Normal
+7,6,188,26.5,25,0,0,Normal
+0,6,174,35.2,104,0,0,Normal
+1,2,59,14800.4,32,1,1,Data transfer anomaly
+6,1,98,13826.9,1,0,1,Data transfer anomaly
+2,27,50,12001.0,11,0,1,Data transfer anomaly
+64,26,171,36.4,13,0,0,Credential abuse
+5,1,232,91.1,31,1,0,Normal
+0,6,310,216.0,1,0,0,Normal
+6,5,326,70.0,19,0,1,Normal
+0,5,186,41.2,2,0,0,Normal
+29,43,44,174.1,6,0,1,Credential abuse
+3,6,298,6263.3,2,0,1,Normal
+0,7,300,137.7,35,1,0,Normal
+0,4,253,160.8,8,0,0,Normal
+4,5,305,223.9,23,0,1,Normal
+2,25,175,3.6,10,0,0,Normal
+2,43,102,92.2,29,0,1,Normal
+2,4,121,914.8,6,0,1,Data transfer anomaly
+24,19,10,204.3,34,1,0,Credential abuse
+7,4,77,197.6,0,0,0,Normal
+7,6,296,12973.2,34,0,1,Data transfer anomaly
+2,7,31,74.7,15,0,0,Normal
+2,8,197,113.8,11,1,0,Normal
+2,1,235,37.5,22,0,0,Normal
+3,7,94,32.6,10,1,0,Normal
+7,1,195,181.4,27,0,1,Normal
+5,2,309,282.0,29,0,0,Normal
+0,1,181,293.6,30,0,0,Normal
+6,3,268,290.8,30,0,0,Normal
+4,1,57,2814.6,8,0,1,Data transfer anomaly
+3,3,87,19.9,5,0,0,Normal
+2,2,41,135.4,23,0,0,Normal
+17,18,26,203.3,3,0,1,Credential abuse
+2,2,132,120.0,12,1,0,Normal
+5,1,216,81.9,236,1,0,Normal
+7,8,243,11623.0,6,0,0,Data transfer anomaly
+1,8,160,121.6,2,0,1,Normal
+1,1,142,80.1,34,0,1,Normal
+1,4,68,134.9,0,0,0,Normal
+6,7,243,305.3,2,0,0,Normal
+6,6,193,20.3,18,0,0,Normal
+6,7,108,219.5,12,0,0,Normal
+6,3,240,61.5,10,0,0,Normal
+2,5,118,251.7,8,0,0,Normal
+5,5,85,33.4,32,0,0,Normal
+7,2,326,297.8,9,0,0,Normal
+54,22,120,65.1,21,0,0,Credential abuse
+0,6,280,76.2,15,0,1,Normal
+3,61,464,226.3,427,0,0,Traffic anomaly
+7,7,296,216.4,31,0,0,Normal
+4,6,110,14870.9,15,1,1,Data transfer anomaly
+6,46,1865,67.6,67,0,1,Traffic anomaly
+5,5,268,2524.8,21,1,0,Data transfer anomaly
+7,3,65,273.3,15,1,0,Normal
+1,5,100,123.8,18,1,0,Normal
+3,4,88,301.2,7,0,0,Normal
+51,5,298,132.6,29,1,0,Credential abuse
+5,3,80,298.3,287,0,0,Normal
+3,6,151,236.8,11,0,0,Normal
+7,1,65,159.6,10,0,0,Normal
+35,29,83,72.0,28,0,1,Credential abuse
+4,1,31,296.1,22,0,0,Normal
+5,6,273,211.0,2,1,0,Normal
+15,31,166,60.4,29,1,1,Credential abuse
+10,16,211,169.8,5,1,1,Credential abuse
+39,19,21,192.7,11,1,0,Credential abuse
+3,4,83,54.9,28,0,0,Normal
+58,18,155,117.0,30,0,1,Credential abuse
+5,1,248,127.7,3,0,0,Normal
+7,2,266,258.4,12,0,1,Normal
+1,6,291,71.9,35,0,0,Normal
+7,7,142,171.4,16,0,0,Normal
+17,14,115,313.5,13,0,1,Credential abuse
+51,44,86,111.4,9,0,1,Credential abuse
+6,3,324,317.7,21,0,0,Normal
+7,4,42,273.8,7,0,0,Normal
+1,4,11,155.9,20,0,0,Normal
+5,3,14,284.4,4,0,0,Normal
+4,7,125,183.1,30,0,0,Normal
+7,1,193,102.6,4,0,0,Normal
+6,5,44,25.7,21,0,0,Normal
+11,28,310,103.4,35,0,0,Credential abuse
+0,2,326,1756.7,31,0,1,Data transfer anomaly
+41,34,244,170.7,29,1,1,Credential abuse
+1,3,75,140.7,24,0,1,Normal
+65,23,188,76.7,13,1,0,Credential abuse
+37,4,23,305.3,21,0,1,Normal
+0,6,256,258.6,17,0,0,Normal
+7,1,33,4904.8,26,0,1,Data transfer anomaly
+7,8,166,283.3,5,0,1,Normal
+0,5,177,11.5,26,0,0,Normal
+6,5,297,137.1,11,0,0,Normal
+31,41,299,223.0,14,1,1,Credential abuse
+2,8,219,216.1,27,0,0,Normal
+29,20,186,295.3,26,0,0,Credential abuse
+4,2,164,196.2,25,0,0,Normal
+34,20,304,144.8,14,1,0,Credential abuse
+54,34,122,16.2,21,0,1,Credential abuse
+4,67,878,51.3,107,0,0,Traffic anomaly
+7,1,253,105.3,33,0,0,Normal
+5,8,307,43.1,8,1,1,Normal
+4,7,40,48.3,14,0,0,Normal
+62,29,77,249.4,13,0,1,Credential abuse
+5,8,9,178.2,27,0,1,Normal
+1,5,192,177.3,12,0,0,Normal
+3,6,32,283.3,18,0,1,Normal
+2,1,135,3475.1,29,1,1,Data transfer anomaly
+49,24,284,266.2,2,0,0,Credential abuse
+0,3,53,207.3,31,0,0,Normal
+0,5,114,269.4,3,0,0,Normal
+0,3,90,261.0,17,0,0,Normal
+2,4,110,43.6,9,0,0,Normal
+6,2,118,66.2,0,0,1,Normal
+1,2,227,250.9,23,0,1,Normal
+7,6,169,80.5,3,0,0,Normal
+2,4,1467,178.4,16,0,1,Normal
+2,1,73,8911.2,29,0,0,Data transfer anomaly
+2,3,75,94.4,23,1,0,Normal
+4,8,60,5122.2,30,1,1,Data transfer anomaly
+36,13,33,124.2,34,0,1,Credential abuse
+1,3,87,102.0,2,0,0,Normal
+4,5,267,232.2,9,0,0,Normal
+1,3,59,42.5,5,0,1,Normal
+3,6,291,133.7,3,0,0,Normal
+0,8,157,222.3,14,0,0,Normal
+17,35,99,191.8,7,0,0,Credential abuse
+2,3,18,116.1,18,0,1,Normal
+20,22,106,290.9,0,1,1,Credential abuse
+7,6,14,87.4,1,0,1,Normal
+39,20,321,245.4,20,0,0,Credential abuse
+39,34,314,237.4,26,1,1,Credential abuse
+0,7,49,283.6,22,0,1,Normal
+5,3,85,190.0,7,1,0,Normal
+3,61,1302,189.7,491,0,0,Traffic anomaly
+10,31,96,264.7,18,1,1,Credential abuse
+5,2,107,66.3,6,0,0,Normal
+3,3,40,262.2,5,0,1,Normal
+1,6,159,164.1,7,0,0,Normal
+7,7,160,286.1,6,0,1,Normal
+0,7,166,1954.3,8,0,0,Normal
+7,8,276,14414.5,20,1,1,Data transfer anomaly
+2,13,74,70.4,11,1,1,Credential abuse
+4,4,65,90.8,31,0,0,Normal
+1,45,2507,276.2,143,0,0,Traffic anomaly
+3,46,289,7.3,14,0,0,Normal
+0,6,108,239.6,34,0,0,Normal
+5,1,175,259.3,17,0,0,Normal
+47,7,221,269.7,10,1,1,Credential abuse
+7,7,132,274.6,11,0,0,Normal
+6,53,817,260.8,600,0,1,Traffic anomaly
+57,10,211,146.1,15,1,1,Credential abuse
+2,4,123,229.7,9,1,0,Normal
+5,3,244,14096.4,4,0,0,Data transfer anomaly
+7,7,56,12461.3,27,0,1,Data transfer anomaly
+4,4,46,199.2,29,0,0,Normal
+1,6,311,4799.1,34,1,0,Data transfer anomaly
+2,7,200,9349.3,25,0,1,Data transfer anomaly
+4,3,183,8119.9,17,0,0,Normal
+0,8,145,9038.4,9,1,0,Data transfer anomaly
+24,39,295,2.2,29,1,0,Credential abuse
+1,4,319,256.8,19,0,0,Normal
+5,4,212,234.9,34,0,1,Normal
+0,60,390,101.8,379,0,0,Traffic anomaly
+0,3,212,45.5,29,1,0,Normal
+0,3,146,3671.9,16,0,1,Data transfer anomaly
+0,70,1422,98.3,153,0,0,Traffic anomaly
+3,3,84,296.2,28,0,0,Normal
+30,28,60,189.9,22,1,0,Credential abuse
+7,5,229,144.2,3,0,0,Normal
+1,8,90,133.2,2,1,0,Normal
+1,1,126,87.6,18,0,0,Normal
+0,7,255,88.5,21,0,0,Normal
+5,24,1675,300.9,397,0,0,Traffic anomaly
+7,3,169,298.4,11,0,0,Normal
+3,4,158,141.2,1,0,0,Normal
+4,6,198,191.5,27,0,1,Normal
+3,6,11,157.0,5,0,0,Normal
+45,1,9,237.4,25,0,1,Normal
+3,79,1359,158.8,399,0,0,Traffic anomaly
+16,24,95,58.7,19,1,1,Credential abuse
+1,8,42,18.5,3,0,0,Normal
+4,8,240,99.0,30,0,0,Normal
+4,69,837,234.4,409,0,0,Traffic anomaly
+40,38,141,93.3,13,1,1,Credential abuse
+1,4,130,264.3,33,0,0,Normal
+7,3,293,22.8,445,0,0,Normal
+1,6,100,40.0,19,0,0,Normal
+3,8,270,17.0,32,0,1,Normal
+4,5,203,159.4,30,0,0,Normal
+1,42,1890,68.0,485,0,0,Traffic anomaly
+0,1,26,3765.6,34,0,1,Data transfer anomaly
+26,22,56,225.7,34,1,1,Credential abuse
+4,8,306,12437.5,10,1,0,Data transfer anomaly
+2,2,311,17.4,9,1,0,Normal
+1,3,161,169.7,12,0,0,Normal
+0,6,305,169.8,16,0,0,Normal
+3,76,779,243.6,129,0,0,Traffic anomaly
+0,40,278,161.4,27,0,1,Normal
+7,2,148,779.8,21,0,0,Data transfer anomaly
+2,64,2082,150.3,644,0,1,Traffic anomaly
+5,12,2253,265.5,57,0,0,Traffic anomaly
+45,9,210,7.4,7,1,0,Credential abuse
+7,64,523,207.2,335,0,0,Traffic anomaly
+1,69,1427,91.4,455,0,0,Traffic anomaly
+7,54,2437,242.7,455,0,1,Traffic anomaly
+3,1,11,200.9,34,0,0,Normal
+1,6,157,6063.9,15,0,1,Data transfer anomaly
+1,2,202,93.6,25,0,0,Normal
+3,19,1899,59.0,464,0,0,Traffic anomaly
+1,7,138,82.8,26,1,0,Normal
+31,11,179,171.8,19,1,0,Credential abuse
+3,1,143,46.5,26,0,1,Normal
+4,50,1215,145.6,67,0,0,Traffic anomaly
+0,7,261,129.3,0,0,1,Normal
+7,52,2552,241.7,509,0,0,Traffic anomaly
+7,5,108,7.8,27,0,0,Normal
+6,18,2427,65.8,550,0,0,Traffic anomaly
+5,4,127,69.4,18,0,0,Normal
+0,1,326,292.3,22,0,0,Normal
+2,3,210,13891.7,16,0,1,Data transfer anomaly
+45,1,190,144.6,8,1,0,Normal
+61,39,297,69.6,17,0,1,Credential abuse
+54,39,81,240.5,34,1,0,Credential abuse
+6,12,1109,57.6,341,0,0,Traffic anomaly
+1,1,26,62.4,24,0,1,Normal
+0,3,287,128.4,10,1,0,Normal
+5,4,208,286.0,26,0,1,Normal
+0,1,181,149.3,20,1,1,Normal
+0,1,244,1888.3,29,1,0,Normal
+3,7,297,14.2,32,0,1,Normal
+1,1,137,101.9,17,0,0,Normal
+2,53,250,267.1,29,0,0,Normal
+4,5,75,59.6,9,1,0,Normal
+4,2,80,305.4,1,0,0,Normal
+7,55,1643,197.8,141,0,0,Traffic anomaly
+6,2,246,193.3,19,0,1,Normal
+5,6,307,173.3,7,0,1,Normal
+52,22,95,257.9,34,0,0,Credential abuse
+6,7,72,69.2,24,0,0,Normal
+7,5,20,164.1,14,0,0,Normal
+1,1,259,1182.6,8,0,1,Data transfer anomaly
+3,39,1491,307.9,598,0,0,Traffic anomaly
+7,1,266,51.3,14,0,0,Normal
+2,1,94,22.0,10,0,0,Normal
+9,5,176,1.5,13,1,1,Credential abuse
+57,40,130,190.4,0,0,1,Credential abuse
+0,73,1175,182.1,512,0,1,Traffic anomaly
+7,1,206,3.8,21,0,0,Normal
+6,8,140,12321.9,2,0,0,Data transfer anomaly
+42,2,133,305.0,5,0,0,Normal
+48,21,176,160.9,19,0,0,Credential abuse
+4,42,1510,10.6,640,0,0,Traffic anomaly
+6,7,234,48.3,3,1,0,Normal
+22,36,284,291.4,32,1,0,Credential abuse
+6,3,25,170.4,32,0,0,Normal
+10,4,191,13989.5,12,0,1,Data transfer anomaly
+58,44,62,1258.6,26,0,1,Credential abuse
+7,3,120,18.7,27,0,1,Normal
+2,8,52,10.5,11,0,0,Normal
+6,2,187,8195.7,1,0,1,Data transfer anomaly
+19,13,167,122.8,2,0,1,Credential abuse
+54,44,62,199.4,21,0,0,Credential abuse
+4,78,1042,179.1,212,1,0,Traffic anomaly
+53,28,101,126.8,0,0,0,Credential abuse
+2,5,47,8391.1,28,0,1,Data transfer anomaly
+7,2,89,185.4,13,0,1,Normal
+4,8,162,311.6,8,0,0,Normal
+4,7,201,175.7,7,0,0,Normal
+5,45,1509,82.9,135,1,0,Traffic anomaly
+7,4,287,176.6,33,0,0,Normal
+4,4,180,217.0,18,0,0,Normal
+9,26,282,8.4,25,0,0,Credential abuse
+2,6,167,63.5,17,1,0,Normal
+6,1,167,196.0,33,0,0,Normal
+6,1,37,65.6,3,0,1,Normal
+0,2,53,258.6,2,0,1,Normal
+1,4,62,240.3,31,0,0,Normal
+30,43,61,283.2,24,0,0,Credential abuse
+4,8,276,3748.0,23,0,0,Normal
+2,2,19,151.7,10,0,0,Normal
+0,8,78,249.6,3,0,0,Normal
+0,2,323,150.9,9,0,1,Normal
+61,18,254,157.4,7,1,0,Credential abuse
+0,3,154,175.5,35,0,0,Normal
+0,3,139,214.5,18,0,0,Normal
+2,3,70,125.6,2,0,0,Normal
+5,8,140,128.1,30,1,0,Normal
+6,2,133,185.4,23,0,0,Normal
+0,2,216,286.4,9,0,1,Normal
+5,1,275,245.6,10,0,1,Normal
+47,3,155,173.8,18,0,0,Normal
+1,1,169,7916.6,2,0,0,Normal
+6,52,1303,228.4,362,0,0,Traffic anomaly
+5,1,68,281.9,17,0,0,Normal
+6,2,171,151.7,35,0,0,Normal
+1,8,260,106.1,6,0,0,Normal
+1,6,193,83.8,24,0,0,Normal
+7,65,1864,235.3,331,0,0,Traffic anomaly
+2,1,191,21.6,6,1,1,Normal
+5,7,142,241.7,30,0,0,Normal
+57,15,1030,156.2,19,0,1,Credential abuse
+7,60,2513,16.9,457,0,0,Traffic anomaly
+2,5,31,9946.8,27,1,1,Data transfer anomaly
+3,6,114,232.8,25,0,0,Normal
+6,8,318,17.6,1,0,0,Normal
+3,3,37,5496.7,23,0,1,Data transfer anomaly
+7,67,2107,134.4,308,0,0,Traffic anomaly
+5,7,238,19.4,30,0,0,Normal
+4,3,231,272.3,1,0,0,Normal
+7,17,1071,240.1,224,0,1,Traffic anomaly
+1,2,46,267.7,23,0,0,Normal
+1,7,92,5861.9,18,0,1,Data transfer anomaly
+0,6,97,300.9,27,0,1,Normal
+2,44,1105,239.3,452,1,0,Traffic anomaly
+0,12,1234,9.1,127,0,0,Traffic anomaly
+0,6,13,301.3,18,0,1,Normal
+4,5,200,185.2,7,0,0,Normal
+6,60,1261,2.7,311,0,1,Traffic anomaly
+56,35,317,70.9,14,1,0,Credential abuse
+6,4,186,209.1,19,0,0,Normal
+6,7,239,127.0,21,0,0,Normal
+40,38,309,157.1,23,1,0,Credential abuse
+5,7,19,55.1,34,1,0,Normal
+2,1,1110,14192.4,4,1,0,Data transfer anomaly
+0,4,96,287.7,22,0,0,Normal
+3,6,42,5456.0,23,1,0,Data transfer anomaly
+5,5,176,255.0,2,0,0,Normal
+4,4,327,62.8,15,0,1,Normal
+2,7,75,3.3,34,1,0,Normal
+3,2,72,13249.7,17,0,1,Data transfer anomaly
+2,1,68,46.5,31,0,1,Normal
+4,3,41,290.1,24,0,0,Normal
+3,8,183,199.5,6,0,1,Normal
+25,34,198,75.0,25,1,0,Credential abuse
+4,7,60,6644.3,162,0,1,Data transfer anomaly
+30,18,78,87.3,12,0,1,Credential abuse
+2,2,305,205.1,19,0,0,Normal
+7,3,141,149.7,8,0,0,Normal
+1,4,138,201.4,20,0,0,Normal
+0,5,285,155.1,2,0,0,Normal
+3,4,95,188.9,35,0,1,Normal
+2,6,247,13303.8,18,0,1,Data transfer anomaly
+9,36,172,224.1,30,1,1,Credential abuse
+5,60,1041,276.1,613,0,1,Traffic anomaly
+5,1,62,171.1,22,0,0,Normal
+4,8,96,177.2,12,0,0,Normal
+2,3,133,295.1,5,0,0,Normal
+6,10,1424,266.2,395,1,0,Traffic anomaly
+5,40,107,60.1,30,0,0,Normal
+1,4,133,119.3,12,0,1,Normal
+1,12,2516,71.9,192,0,0,Traffic anomaly
+35,12,151,128.7,26,1,1,Credential abuse
+0,1,301,1761.4,29,0,0,Data transfer anomaly
+35,23,565,37.6,16,1,1,Credential abuse
+4,2,108,8064.9,29,1,1,Data transfer anomaly
+3,5,317,94.2,2,0,0,Normal
+5,2,269,176.6,1,0,0,Normal
+22,32,161,1850.4,2,1,0,Credential abuse
+6,6,108,160.8,24,0,0,Normal
+5,5,282,118.9,14,0,0,Normal
+4,8,96,64.1,27,0,0,Normal
+0,6,124,11244.9,21,1,1,Data transfer anomaly
+0,1,305,250.1,30,0,0,Normal
+6,2,158,71.9,32,0,0,Normal
+6,7,50,174.0,28,0,0,Normal
+6,8,75,217.7,24,0,0,Normal
+1,6,160,11312.2,5,0,1,Data transfer anomaly
+2,2,13,248.9,19,0,0,Normal
+6,14,1732,312.4,82,0,0,Traffic anomaly
+4,7,311,163.4,13,1,0,Normal
+6,8,69,175.8,8,0,1,Normal
+4,65,1697,6.2,268,0,0,Traffic anomaly
+0,7,249,240.7,26,0,0,Normal
+7,7,20,237.7,20,0,0,Normal
+4,64,668,265.3,603,1,0,Traffic anomaly
+33,14,216,125.7,11,1,0,Credential abuse
+3,3,268,268.7,5,0,0,Normal
+34,3,222,225.1,13,0,0,Normal
+4,5,95,130.3,18,0,1,Normal
+3,2,129,306.5,19,0,0,Normal
+5,7,238,9.5,24,0,1,Normal
+3,1,196,83.4,33,0,0,Normal
+4,4,35,6477.9,4,0,1,Data transfer anomaly
+4,4,66,110.7,33,0,0,Normal
+12,5,305,294.8,9,0,0,Normal
+0,2,251,6943.2,9,1,1,Data transfer anomaly
+1,8,89,129.3,33,0,0,Normal
+17,37,277,105.1,1,1,0,Credential abuse
+7,5,53,25.0,34,1,0,Normal
+10,37,95,256.1,25,1,1,Credential abuse
+2,7,107,215.5,16,0,1,Normal
+2,5,1355,319.5,31,0,1,Normal
+2,5,91,8970.0,23,1,0,Data transfer anomaly
+0,3,290,291.1,28,0,0,Normal
+6,8,8,43.1,18,0,0,Normal
+4,1,188,10633.7,27,0,0,Data transfer anomaly
+0,4,212,264.8,17,0,0,Normal
+7,8,135,166.2,17,0,0,Normal
+2,4,227,13.3,25,0,0,Normal
+4,2,74,119.9,19,0,0,Normal
+2,3,33,4379.7,11,0,1,Data transfer anomaly
+6,3,104,13395.0,24,0,1,Data transfer anomaly
+40,33,172,240.7,30,0,1,Credential abuse
+6,1,162,14236.5,16,0,0,Data transfer anomaly
+3,4,314,28.0,8,0,1,Normal
+0,8,212,47.8,4,0,0,Normal
+0,5,296,23.6,19,0,1,Normal
+2,8,75,11.6,34,0,0,Normal
+2,5,13,106.1,9,1,1,Normal
+7,7,227,195.2,6,0,0,Normal
+0,6,213,171.3,0,1,0,Normal
+7,7,217,7438.2,33,0,0,Data transfer anomaly
+4,1,166,2827.0,19,1,1,Data transfer anomaly
+18,8,57,947.8,31,1,0,Credential abuse
+2,1,83,222.7,4,0,0,Normal
+3,5,102,259.5,19,0,0,Normal
+4,8,228,9.2,34,0,1,Normal
+0,8,219,14672.0,4,0,0,Data transfer anomaly
+3,3,283,190.2,5,0,0,Normal
+1,6,268,1.5,22,0,1,Normal
+7,5,146,230.1,25,0,0,Normal
+0,8,250,12510.1,18,1,1,Data transfer anomaly
+4,1,135,193.7,34,0,1,Normal
+60,38,90,245.7,2,1,0,Credential abuse
+0,8,281,10603.2,9,0,1,Data transfer anomaly
+3,4,129,110.3,26,0,1,Normal
+4,5,18,12678.3,32,0,1,Data transfer anomaly
+0,3,29,313.3,7,0,0,Normal
+14,25,48,30.3,9,1,0,Credential abuse
+6,4,103,210.9,7,0,0,Normal
+2,3,17,101.0,30,0,0,Normal
+4,5,253,232.7,3,0,0,Normal
+3,2,235,240.5,18,0,1,Normal
+3,5,223,280.6,31,0,0,Normal
+3,6,303,120.9,0,0,0,Normal
+4,1,74,120.3,35,0,1,Normal
+0,6,34,126.5,2,0,0,Normal
+2,38,227,85.8,0,0,0,Normal
+1,3,38,258.0,15,0,1,Normal
+52,42,110,245.8,29,1,0,Credential abuse
+6,69,1778,199.8,549,0,1,Traffic anomaly
+43,42,330,189.4,8,1,1,Credential abuse
+1,1,330,180.0,35,0,0,Normal
+4,6,211,313.7,10,0,0,Normal
+7,8,34,101.5,26,0,0,Normal
+6,3,166,173.8,1,0,0,Normal
+6,7,16,42.8,22,0,1,Normal
+5,4,10,8898.6,14,0,0,Normal
+0,6,277,141.4,3,0,1,Normal
+5,5,234,181.9,3,0,0,Normal
+1,6,247,187.1,20,0,1,Normal
+6,7,161,271.4,25,0,0,Normal
+3,4,173,228.6,31,0,0,Normal
+0,6,247,16.7,11,0,0,Normal
+1,56,2121,273.9,545,0,1,Traffic anomaly
+2,8,116,251.8,8,0,0,Normal
+2,3,172,77.6,10,0,0,Normal
+2,5,92,141.1,15,0,0,Normal
+5,3,31,44.6,11,1,1,Normal
+6,4,124,243.8,11,0,0,Normal
+1,3,1413,3.9,30,0,0,Normal
+6,1,234,104.2,4,0,0,Normal
+6,5,133,69.1,9,0,0,Normal
+34,36,260,144.4,29,0,1,Credential abuse
+7,1,234,12054.7,35,1,1,Data transfer anomaly
+2,48,569,233.2,180,0,0,Traffic anomaly
+6,8,195,162.5,27,0,1,Normal
+6,3,15,269.8,15,0,1,Normal
+6,5,218,9107.4,18,1,0,Data transfer anomaly
+7,5,314,252.9,16,0,0,Normal
+5,6,15,277.5,13,0,0,Normal
+2,3,121,312.1,16,0,1,Normal
+9,4,176,197.5,35,0,1,Credential abuse
+39,23,106,261.5,33,1,0,Credential abuse
+7,8,40,271.3,32,0,0,Normal
+7,1,176,210.7,18,1,0,Normal
+3,5,302,205.9,25,0,0,Normal
+4,7,20,241.2,20,0,0,Normal
+6,4,285,78.0,0,0,0,Normal
+1,1,286,19.9,9,0,0,Normal
+5,6,171,234.7,32,0,0,Normal
+6,6,175,14871.9,22,0,1,Data transfer anomaly
+6,8,180,167.2,26,0,0,Normal
+1,7,203,113.6,20,0,1,Normal
+1,8,159,2.6,12,0,0,Normal
+3,6,248,277.7,4,0,0,Normal
+4,5,1497,293.3,32,0,1,Normal
+3,1,319,248.8,17,0,1,Normal
+6,2,318,152.7,31,0,0,Normal
+2,59,86,316.8,584,0,1,Traffic anomaly
+5,7,259,96.4,32,0,1,Normal
+35,4,17,284.4,35,1,0,Credential abuse
+29,55,54,113.9,33,1,0,Credential abuse
+0,4,57,180.8,28,0,0,Normal
+5,2,166,22.3,27,0,0,Normal
+49,37,264,167.5,8,0,0,Credential abuse
+6,3,1479,207.3,14,0,0,Normal
+4,3,243,2117.2,30,0,0,Normal
+6,3,310,69.2,5,0,0,Normal
+1,8,284,12429.4,18,0,0,Data transfer anomaly
+0,7,86,76.1,29,0,0,Normal
+0,3,95,73.7,3,1,0,Normal
+4,8,36,215.1,35,0,0,Normal
+4,2,329,253.3,26,0,0,Normal
+0,8,115,148.6,4,0,1,Normal
+4,6,269,316.0,24,0,0,Normal
+7,7,113,168.5,9,0,0,Normal
+6,2,100,37.5,102,0,0,Normal
+6,2,269,245.7,1,0,0,Normal
+0,2,32,146.0,8,0,0,Normal
+3,4,148,289.8,32,0,0,Normal
+40,43,132,228.7,2,1,1,Credential abuse
+3,6,189,221.3,0,0,0,Normal
+3,66,484,106.0,411,0,0,Traffic anomaly
+7,4,272,88.4,17,0,0,Normal
+1,2,167,21.4,30,0,0,Normal
+48,29,33,64.3,34,0,0,Credential abuse
+48,23,324,143.4,3,0,0,Credential abuse
+4,7,250,184.3,18,1,0,Normal
+6,71,1245,22.2,555,0,0,Traffic anomaly
+1,6,306,302.4,23,0,0,Normal
+21,6,127,34.3,25,1,0,Credential abuse
+4,3,124,73.3,19,1,0,Normal
+5,5,283,79.9,27,0,1,Normal
+4,7,249,227.2,24,0,1,Normal
+4,2,329,156.4,7,0,0,Normal
+2,2,270,12586.6,25,0,1,Data transfer anomaly
+4,36,2344,224.0,505,0,0,Traffic anomaly
+9,13,282,130.2,15,1,0,Credential abuse
+0,7,103,2241.3,12,0,0,Data transfer anomaly
+0,3,168,13861.0,15,0,1,Data transfer anomaly
+54,32,322,188.7,2,0,0,Credential abuse
+0,2,250,276.7,4,0,0,Normal
+4,5,809,197.8,13,0,0,Normal
+6,5,79,6033.3,24,1,1,Data transfer anomaly
+5,7,321,203.2,22,0,1,Normal
+58,39,55,96.3,2,1,0,Credential abuse
+1,4,146,249.7,16,0,0,Normal
+3,1,161,150.6,15,0,1,Normal
+1,6,254,94.3,12,0,1,Normal
+7,11,1535,263.8,59,1,0,Traffic anomaly
+7,8,230,136.6,32,0,0,Normal
+4,2,282,154.3,15,1,1,Normal
+6,8,281,132.6,6,0,1,Normal
+7,2,31,197.2,25,0,0,Normal
+7,1,216,205.9,0,0,0,Normal
+1,6,142,58.2,12,1,1,Normal
+6,6,179,291.3,1,0,0,Normal
+1,2,156,252.5,1,0,0,Normal
+5,3,17,31.4,25,0,0,Normal
+2,3,77,89.6,2,0,0,Normal
+2,1,198,121.5,1,1,0,Normal
+1,2,114,82.7,19,0,0,Normal
+54,42,272,121.8,7,1,0,Credential abuse
+2,4,163,60.2,25,0,0,Normal
+0,3,143,187.2,27,0,0,Normal
+23,21,231,240.4,30,0,0,Credential abuse
+7,4,190,130.1,5,0,1,Normal
+5,6,296,14424.4,17,1,1,Data transfer anomaly
+6,7,161,34.6,30,0,0,Normal
+5,50,1305,281.1,391,0,0,Traffic anomaly
+6,3,303,176.9,21,0,1,Normal
+6,8,311,9775.9,6,0,0,Data transfer anomaly
+3,6,146,68.8,18,0,0,Normal
+0,7,59,126.5,34,0,0,Normal
+1,7,57,114.1,14,0,0,Normal
+3,8,53,2353.1,1,0,1,Data transfer anomaly
+1,12,923,196.7,440,0,0,Traffic anomaly
+1,3,70,313.3,25,0,0,Normal
+6,31,1941,205.9,348,0,0,Traffic anomaly
+3,2,243,45.2,19,1,0,Normal
+1,2,100,4966.5,24,0,0,Normal
+14,14,119,8536.8,7,1,0,Credential abuse
+4,1,49,63.1,14,0,0,Normal
+42,20,148,5429.9,6,1,1,Credential abuse
+1,5,286,30.1,25,1,0,Normal
+1,1,32,271.6,10,0,1,Normal
+6,19,512,129.9,297,0,0,Traffic anomaly
+3,5,264,286.6,21,0,0,Normal
+5,4,46,136.7,30,0,0,Normal
+1,4,286,12893.3,5,0,0,Data transfer anomaly
+1,10,1011,318.8,578,0,0,Traffic anomaly
+28,12,69,43.3,218,0,0,Credential abuse
+7,6,259,8512.3,27,1,0,Data transfer anomaly
+1,7,70,250.6,18,0,0,Normal
+0,2,129,27.3,21,0,1,Normal
+2,7,42,130.7,16,0,0,Normal
+7,5,46,6421.2,23,0,0,Normal
+4,6,226,125.5,18,0,0,Normal
+0,6,62,10102.6,21,1,1,Data transfer anomaly
+2,3,237,204.6,5,0,0,Normal
+13,22,21,83.6,0,0,0,Credential abuse
+0,75,2173,207.8,150,0,0,Traffic anomaly
+6,7,285,192.2,17,0,0,Normal
+2,1,249,131.0,12,0,1,Normal
+2,46,403,46.6,593,0,0,Traffic anomaly
+2,4,191,320.0,274,1,0,Normal
+1,4,198,284.9,6,0,0,Normal
+5,4,171,309.5,28,0,1,Normal
+0,7,156,5766.1,23,0,0,Normal
+0,2,20,286.5,6,0,0,Normal
+4,2,321,107.2,8,0,0,Normal
+4,5,248,2325.4,29,1,1,Data transfer anomaly
+3,1,205,71.8,22,0,0,Normal
+3,8,293,12437.9,7,0,1,Data transfer anomaly
+3,7,313,14386.3,20,0,0,Data transfer anomaly
+0,5,103,184.7,0,0,0,Normal
+54,7,86,166.8,34,1,1,Credential abuse
+4,6,235,286.1,5,0,1,Normal
+6,2,161,9689.5,35,1,1,Data transfer anomaly
+19,24,159,86.9,29,0,0,Credential abuse
+25,9,136,56.5,19,1,1,Credential abuse
+3,7,315,35.5,34,0,0,Normal
+0,7,97,267.1,24,1,0,Normal
+3,4,81,199.0,21,0,0,Normal
+1,6,283,295.0,8,0,0,Normal
+2,7,208,4749.4,5,1,1,Data transfer anomaly
+6,8,285,296.9,11,0,0,Normal
+6,7,317,68.0,0,0,0,Normal
+60,26,126,188.1,32,1,1,Credential abuse
+11,42,303,77.4,15,1,0,Credential abuse
+53,21,58,121.2,11,0,1,Credential abuse
+4,1,238,185.8,9,0,0,Normal
+58,38,127,27.4,24,0,1,Credential abuse
+4,4,235,5.1,7,0,0,Normal
+29,7,239,311.7,27,1,0,Credential abuse
+49,24,21,251.0,10,1,1,Credential abuse
+0,66,448,79.4,440,0,0,Traffic anomaly
+6,4,179,79.5,9,0,0,Normal
+1,3,201,262.2,33,0,0,Normal
+7,30,50,92.3,9,0,1,Normal
+3,54,2407,225.3,434,0,0,Traffic anomaly
+7,5,60,157.6,35,0,0,Normal
+5,4,276,45.5,6,1,0,Normal
+5,38,1860,126.3,110,0,0,Traffic anomaly
+4,6,184,71.4,15,0,0,Normal
+6,8,218,84.0,28,0,0,Normal
+4,6,69,7.9,26,0,0,Normal
+6,6,204,171.3,21,0,1,Normal
+2,50,439,227.8,496,0,0,Traffic anomaly
+4,3,45,42.8,7,0,0,Normal
+2,3,108,10483.3,31,0,0,Data transfer anomaly
+5,8,298,148.9,8,0,0,Normal
+43,13,112,74.4,33,0,1,Credential abuse
+0,5,170,6928.6,25,1,1,Data transfer anomaly
+46,4,10,37.0,8,0,0,Normal
+21,17,72,124.7,16,0,1,Credential abuse
+55,44,1310,54.1,34,1,1,Credential abuse
+25,40,314,43.5,35,0,1,Credential abuse
+5,2,296,297.8,23,1,0,Normal
+1,6,157,125.9,30,0,0,Normal
+17,1,118,11148.6,32,0,1,Data transfer anomaly
+5,7,205,286.1,21,1,1,Normal
+1,5,271,207.0,30,0,0,Normal
+0,2,214,165.7,20,0,0,Normal
+4,23,2008,307.9,584,0,0,Traffic anomaly
+35,37,60,140.1,6,0,1,Credential abuse
+6,8,190,185.7,33,0,1,Normal
+0,6,22,107.2,34,0,1,Normal
+5,7,175,141.3,9,0,0,Normal
+2,5,89,10640.8,9,1,1,Data transfer anomaly
+4,7,227,175.8,13,1,0,Normal
+5,4,88,288.4,29,0,0,Normal
+3,5,170,23.2,23,0,0,Normal
+5,5,226,35.0,15,1,0,Normal
+0,8,72,3705.7,0,0,0,Data transfer anomaly
+7,71,2414,39.6,444,0,0,Traffic anomaly
+0,45,926,290.5,243,1,0,Traffic anomaly
+3,1,186,236.7,30,0,0,Normal
+6,2,304,186.8,30,0,0,Normal
+6,7,241,130.7,2,0,0,Normal
+3,46,916,6.1,433,0,0,Traffic anomaly
+7,4,101,41.6,5,0,0,Normal
+11,11,18,116.4,18,1,0,Credential abuse
+5,1,57,15.0,25,0,0,Normal
+0,3,213,112.2,13,0,0,Normal
+3,4,171,93.2,32,0,0,Normal
+65,36,300,129.5,5,0,0,Credential abuse
+3,3,19,280.6,5,0,0,Normal
+6,52,1430,47.7,215,0,0,Traffic anomaly
+2,5,9,13.6,2,0,0,Normal
+6,1,52,98.0,24,0,0,Normal
+5,5,114,263.8,31,0,0,Normal
+37,16,171,287.7,13,0,1,Credential abuse
+3,2,291,142.4,7,0,0,Normal
+0,18,1722,206.3,601,0,0,Traffic anomaly
+48,32,326,236.9,3,1,1,Credential abuse
+0,2,79,315.2,27,0,0,Normal
+4,38,1394,246.3,135,0,0,Traffic anomaly
+3,4,12,276.0,27,0,1,Normal
+2,2,293,187.5,7,0,1,Normal
+6,6,22,242.6,6,0,0,Normal
+7,37,2025,278.4,286,0,0,Traffic anomaly
+5,1,52,233.5,25,0,0,Normal
+2,3,102,7941.5,27,0,1,Data transfer anomaly
+6,6,94,60.7,34,0,1,Normal
+5,2,77,104.2,30,0,1,Normal
+55,38,255,9.0,12,1,1,Credential abuse
+1,27,1793,155.0,450,0,0,Traffic anomaly
+7,2,66,269.4,19,0,1,Normal
+0,1,316,59.6,17,0,0,Normal
+7,6,245,317.6,14,0,0,Normal
+1,3,182,203.1,4,0,0,Normal
+2,1,213,212.0,22,0,1,Normal
+3,2,295,6.0,10,0,1,Normal
+24,40,141,251.6,24,1,1,Credential abuse
+27,29,175,158.8,5,0,0,Credential abuse

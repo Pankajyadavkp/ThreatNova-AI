@@ -1,0 +1,8 @@
+Purane ThreatNova folder ko delete ya overwrite mat karo.
+1. ZIP par right click > Extract All. Andar ThreatNova-Pro folder VS Code mein open karo.
+2. Start.bat Windows Explorer se double click karo. Ya VS Code PowerShell mein .\Start.bat chalao.
+3. Pehli baar internet chahiye. Server message ke baad Chrome mein http://127.0.0.1:8030 kholo.
+4. Pehle apna admin account banao. Fresh install mein purana login ya data transfer nahi hota.
+5. System monitor kholo. Do samples aane do. Windows log count permission ke bina unavailable ho sakta hai.
+6. GitHub ke liye Source Control > Initialize Repository. Files review karo, phir initial commit karo. Publish Branch / Publish to GitHub select karke sign in karo. Pehle private repository choose kar sakte ho.
+7. Resume ke liye sirf apne actual contribution wale points use karo. Private demo ko recruiter ke liye link karne se pehle sharing access check karo.
