@@ -1,5 +1,14 @@
 # ThreatNova AI | Incident triage and system monitoring
 A local academic project for exploring security alerts. This edition starts with an empty database. Keep the existing project separate.
+## Full dashboard on Render
+
+[Deploy the Python app](https://render.com/deploy?repo=https://github.com/Pankajyadavkp/ThreatNova-AI) or run it locally using the steps below. [GitHub Pages](https://pankajyadavkp.github.io/ThreatNova-AI/) serves a separate static incident lab.
+
+* Review the free web service and enter a unique 16–128 character `TN_ADMIN_PASSWORD` in Render only. Never commit it. Open the generated HTTPS address and sign in as `admin`. Add analysts from the admin panel as needed. Use synthetic data only. All users share incidents.
+* Free instances use temporary storage. Restarts, sleep and redeploys can erase incidents, sessions and analysts. The admin is provisioned from the secret at startup. For persistent SQLite use one instance with a persistent disk and set `TN_DB_PATH` to a database file on that disk. Never upload your local user database.
+* The monitor measures the Python host. Windows logon counts require local Windows access. Optional SMTP delivery depends on provider support. Automatic redeployment is off. Redeploy manually after updates.
+* The cloud entry point is `cloud:create_app()` behind Render HTTPS. Test after installing requirements-cloud.txt with `python -m unittest test_cloud`. Use a dedicated training instance. Login attempts are limited across the instance.
+
 
 ## Windows
 Extract the entire archive. Open the ThreatNova folder in VS Code. In PowerShell run ` .\Start.bat ` or double-click Start.bat in Explorer. Use Python 3.11+ and internet for dependency installation. Wait for the server message, then open http://127.0.0.1:8030 in Chrome on the same PC. Leave the terminal running. Stop with Ctrl+C.

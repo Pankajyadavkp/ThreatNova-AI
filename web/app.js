@@ -210,7 +210,7 @@ $("mail").onclick=async()=>{
 async function boot(){
  const s=await api("/api/session");first=s.first;
  if(!s.user){
-  say("intro",first?"First visit · Create the local admin account":"Sign in to your workspace");
+  say("intro",first?"First visit · Create the local admin account":location.protocol==="https:"?"Cloud workspace · Training data only. Changes may reset on restart.":"Sign in to your workspace");
   say("enter",first?"Create admin account":"Sign in");$("enter").disabled=false;return;
  }
  document.body.classList.remove("locked");$("entry").hidden=true;
@@ -238,7 +238,7 @@ async function sampleMachine(){
      const unit=["up","down"].includes(k)?" KiB/s":"%";
      tile.append(create("span",label),create("strong",r[k]==null?"Waiting":r[k]+unit));box.append(tile);
    }
-   say("sampleTime","Local computer · "+new Date().toLocaleTimeString()+" · refresh every 5 seconds");
+   say("sampleTime","Python host · "+new Date().toLocaleTimeString()+" · refresh every 5 seconds");
    say("auditCounts",r.audit?"Windows logons · "+r.audit.success+" successful / "+r.audit.failed+" failed"+(r.audit.capped?" (latest 1,001 only)":""):"Windows audit counts unavailable on this system or account.");
  }catch(e){say("sampleTime","Sample unavailable · "+e.message);}
 }

@@ -9,11 +9,11 @@
 <body class="locked">
 <section id="entry" class="panel">
 <img src="/logo.png" width="62" height="62" alt="">
-<h1>ThreatNova AI</h1><p id="intro">Connecting to your local workspace…</p>
+<h1>ThreatNova AI</h1><p id="intro">Connecting to your workspace…</p>
 <form id="login"><label>Username<input name="name" required minlength="3" maxlength="32" autocomplete="username"></label>
 <label>Password · 12–128 characters<input type="password" name="password" required minlength="12" maxlength="128" autocomplete="current-password"></label>
 <button id="enter" disabled>Sign in</button><p id="loginerror" role="alert"></p></form>
-<details><summary>About ThreatNova AI</summary><p>A local academic dashboard for exploring simulated security events, reviewing machine learning predictions and recording investigations. Sign in to see how the models work.</p></details>
+<details><summary>About ThreatNova AI</summary><p>An academic dashboard for exploring simulated security events, reviewing machine learning predictions and recording investigations. Sign in to see how the models work.</p></details>
 </section>
 <header class="topbar">
 <a class="brand" href="#overview"><img src="/logo.png" width="44" height="44" alt=""><span>ThreatNova <b>AI</b><small>Security workspace</small></span></a>
@@ -24,7 +24,7 @@
 </header>
 <main>
 <div class="utility"><button id="bell" class="secondary">Alerts</button><button id="theme" class="secondary">Light mode</button></div>
-<section id="overview" class="heading"><div><p class="eyebrow">LOCAL WORKSPACE</p><h1>Security overview</h1></div>
+<section id="overview" class="heading"><div><p class="eyebrow">SECURITY WORKSPACE</p><h1>Security overview</h1></div>
 <button id="demo">Generate 30 demo events</button></section>
   <div id="notice" role="status" aria-live="polite"></div>
   <section class="kpis" aria-label="Event statistics">
@@ -79,7 +79,7 @@
     </article>
   </section>
   <section id="tools" class="workgrid">
-<article class="panel"><h2>URL risk demo</h2><p>Analyze a sample address without opening it. Only six yes/no features go to the local model.</p>
+<article class="panel"><h2>URL risk demo</h2><p>Analyze a sample address without opening it. Only six yes/no features go to the model.</p>
 <form id="urlForm"><label>Sample URL<input type="url" id="urlText" placeholder="https://example.org" required maxlength="2048"></label><button>Check URL</button></form><p id="urlResult" role="status"></p><small>Synthetic model. A low score cannot establish whether a site is safe.</small></article>
 <article class="panel"><h2>Password check</h2><p>Try a made-up example. This estimate runs in your browser.</p>
 <label>Sample password<input id="samplePw" type="password" autocomplete="off" maxlength="128"></label>
@@ -97,11 +97,11 @@
 <article><h3>Recent successful logins · UTC</h3><div id="logins"></div></article></div>
 <h3>Email summary</h3><p id="mailStatus"></p><button id="mail" disabled>Send counts to configured recipient</button></section>
 <section id="about" class="panel"><div class="brand"><img src="/logo.png" width="46" alt=""><h2>About ThreatNova AI</h2></div>
-<p>ThreatNova AI is a local cybersecurity training project. It helps you decide which events to review first and keep a record of your findings.</p>
+<p>ThreatNova AI is a cybersecurity training project. It helps you decide which events to review first and keep a record of your findings.</p>
 <div class="workgrid"><article><h3>How an event is scored</h3><p>A Random Forest uses seven inputs, including failed logins and outbound traffic, to classify each event. An Isolation Forest compares the event with simulated normal activity.</p>
 <p>The priority score assigns up to 85 points for the classifier’s estimated chance of a non-normal event and 15 points for an unusual pattern. It helps order reviews. It cannot confirm an attack.</p></article>
 <article><h3>Try an investigation</h3><p>Generate demo events, select an incident and choose Review. Record what you observed and change the status. Reopen the event to see your saved note.</p>
-<h3>Data and limits</h3><p>Events and accounts are stored in local SQLite. Demo records and training data are synthetic. The app has no live monitoring or automatic blocking. Use authorized data only.</p></article></div>
+<h3>Data and limits</h3><p>Events and accounts are stored in SQLite on the machine running Python. Demo records and training data are synthetic. The resource monitor samples the Python host. There is no automatic blocking. Use authorized data only.</p></article></div>
 <details><summary>Technology and model limits</summary><p>Python, scikit-learn, SQLite and JavaScript. The URL demo uses logistic regression trained on generated binary features. It has no reputation feed or independent validation. The metrics above measure the event classifier only.</p></details></section>
 <footer>ThreatNova AI · Academic project</footer>
 </main>
