@@ -40,7 +40,15 @@ def make_handler(store, model):
     url_classifier=url_model.fit()
     class Handler(BaseHTTPRequestHandler):
         def user(self):
-            return accounts.session(store,self.headers.get("Cookie",""))
+            if not hasattr(self,"_actor"):
+                self._actor = accounts.session(store,self.headers.get("Cookie",""))
+            return self._actor
+
+        def workspace(self):
+            return store.scoped(self.user())
+
+        def log_request(self, code="-", size="-"):
+            self.log_message("%s %s %s", self.command, self.path.split("?")[0], code)
 
         def allowed(self):
             hosts=[f"{name}:{self.server.server_port}" for name in ("localhost","127.0.0.1")]
@@ -85,13 +93,15 @@ def make_handler(store, model):
                 url = urlsplit(self.path)
                 paths = {"/logo.png": ("logo.png", "image/png"), "/": ("index.html", "text/html"), "/style.css": ("style.css", "text/css"),
                          "/app.js": ("app.js", "text/javascript")}
+                if url.path in ("/auth/google","/auth/google/callback"):
+                    return accounts.google_login(self,store,url)
                 if url.path in paths:
                     f, mime = paths[url.path]
                     self.respond(200, (ROOT / "web" / f).read_bytes(), mime if mime == "image/png" else mime+"; charset=utf-8")
                 elif url.path=="/api/session":
                     with store.connection() as db:
                         first=not db.execute("SELECT 1 FROM users LIMIT 1").fetchone()
-                    self.respond(200,{"user":self.user(),"first":first,"email":accounts.configured()})
+                    self.respond(200,{"user":self.user(),"first":first,"email":accounts.configured(),"google":accounts.google_enabled(),"postgres":bool(store.dsn)})
                 elif not self.user():self.respond(401,{"error":"Sign in first."})
                 elif url.path=="/api/resources":
                     if self.user()["role"]!="admin":return self.respond(403,{"error":"Admin only"})
@@ -99,10 +109,10 @@ def make_handler(store, model):
                 elif url.path=="/api/admin":
                     if self.user()["role"]!="admin":return self.respond(403,{"error":"Admin only"})
                     with store.connection() as db:
-                        rows=db.execute("SELECT name,logged FROM logins ORDER BY rowid DESC LIMIT 12").fetchall()
-                    self.respond(200,[dict(r) for r in rows])
+                        rows=db.execute("SELECT name,logged FROM logins ORDER BY logged DESC LIMIT 12").fetchall()
+                    self.respond(200,[{"name":r["name"],"logged":str(r["logged"])} for r in rows])
                 elif url.path == "/api/stats":
-                    self.respond(200, store.stats())
+                    self.respond(200, self.workspace().stats())
                 elif url.path == "/api/model":
                     self.respond(200, model.metrics)
                 elif url.path == "/api/events":
@@ -110,13 +120,13 @@ def make_handler(store, model):
                     status, severity = q.get("status", [""])[0], q.get("severity", [""])[0]
                     if (status and status not in STATUSES) or (severity and severity not in SEVERITIES):
                         raise ValueError("Unknown filter.")
-                    self.respond(200, store.list(status, severity))
+                    self.respond(200, self.workspace().list(status, severity))
                 elif url.path == "/api/export":
                     out = io.StringIO()
                     fields = ["id","timestamp","source","label","severity","risk","status","note",*FEATURES]
                     writer = csv.DictWriter(out, fieldnames=fields)
                     writer.writeheader()
-                    for e in store.list(limit=10000):
+                    for e in self.workspace().list(limit=10000):
                         writer.writerow({k: csv_safe((e | e["features"]).get(k,"")) for k in fields})
                     self.respond(200, out.getvalue().encode("utf-8"), "text/csv; charset=utf-8",
                                  {"Content-Disposition": 'attachment; filename="incidents.csv"'})
@@ -133,18 +143,20 @@ def make_handler(store, model):
                 path = urlsplit(self.path).path
                 if not self.allowed(): return self.respond(403,{"error":"Local requests only"})
                 body = self.body()
+                if path in ("/api/signup","/api/reset","/api/guest"):
+                    return accounts.public_access(self,store,path,body)
                 if path in ("/api/login","/api/logout","/api/register","/api/email"):
                     return accounts.auth_request(self,store,path,body)
                 if not self.user():return self.respond(401,{"error":"Sign in first."})
                 if path=="/api/url":return self.respond(200,url_model.assess(url_classifier,body.get("flags")))
                 if path == "/api/events":
-                    self.respond(201, store.add_many([event_record(body, model)])[0])
+                    self.respond(201, self.workspace().add_many([event_record(body, model)])[0])
                 elif path == "/api/import":
                     events = body.get("events")
                     if not isinstance(events, list) or not 1 <= len(events) <= 250:
                         raise ValueError("Import 1–250 events at a time.")
                     records = [event_record(row, model) for row in events]
-                    self.respond(201, {"created": len(store.add_many(records))})
+                    self.respond(201, {"created": len(self.workspace().add_many(records))})
                 elif path == "/api/demo":
                     count = body.get("count", 30)
                     if type(count) is not int or not 1 <= count <= 100:
@@ -153,13 +165,13 @@ def make_handler(store, model):
                     rows = generate_rows(count, secrets.randbits(32))
                     records = [event_record({"source": f"demo-host-{i % 8 + 1:02}", "features": r}, model)
                                for i, r in enumerate(rows)]
-                    self.respond(201, {"created": len(store.add_many(records))})
+                    self.respond(201, {"created": len(self.workspace().add_many(records))})
                 else:
                     match = re.fullmatch(r"/api/events/(\d+)/status", path)
                     if not match:
                         self.respond(404, {"error": "Not found."})
                         return
-                    result = store.update(int(match[1]), body.get("status"), body.get("note",""))
+                    result = self.workspace().update(int(match[1]), body.get("status"), body.get("note",""))
                     self.respond(200, result) if result else self.respond(404, {"error": "Event not found."})
             except (ValueError, TypeError) as exc:
                 self.respond(400, {"error": str(exc)})

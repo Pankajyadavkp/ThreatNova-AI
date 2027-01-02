@@ -20,15 +20,15 @@ def create_app():
     password = os.environ["TN_ADMIN_PASSWORD"]
     if not host or not 16 <= len(password) <= 128 or not password.strip():
         raise RuntimeError("Set a private TN_ADMIN_PASSWORD (16 to 128 characters).")
-    store = Store(os.getenv("TN_DB_PATH", "/tmp/threatnova.db"))
+    store = Store(os.getenv("TN_DATABASE_URL") or os.getenv("TN_DB_PATH", "/tmp/threatnova.db"))
     accounts.setup(store)
     with store.connection() as db:
         db.execute("BEGIN IMMEDIATE")
         row = db.execute("SELECT * FROM users WHERE name='admin'").fetchone()
         if row is None or not secrets.compare_digest(row["digest"], accounts.digest(password, row["salt"])):
             salt = secrets.token_bytes(16)
-            db.execute("DELETE FROM sessions")
-            db.execute("INSERT OR REPLACE INTO users VALUES(?,?,?,?)",
+            db.execute("DELETE FROM sessions WHERE name='admin'")
+            db.execute("INSERT INTO users VALUES(?,?,?,?) ON CONFLICT(name) DO UPDATE SET digest=excluded.digest,salt=excluded.salt,role=excluded.role",
                        ("admin", salt, accounts.digest(password, salt), "admin"))
     attempts = deque()
     lock = Lock()
@@ -80,7 +80,7 @@ def create_app():
         elif req.method == "POST":
             if not req.content_length or req.content_length > MAX_BODY:
                 return Response("Invalid body size", 413)
-            if req.path == "/api/login":
+            if req.path in ("/api/login","/api/signup","/api/reset","/api/guest"):
                 # Single-worker training deployment. Bound total password verification work.
                 with lock:
                     now = time.monotonic()

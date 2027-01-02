@@ -193,10 +193,55 @@ $("urlForm").onsubmit=async e=>{
  const r=await api("/api/url",{flags});say("urlResult","Demo score "+r.score+"/100 · "+(names.filter((_,i)=>flags[i]).join(", ")||"No selected indicators"));
  }catch(err){say("urlResult",err.message);}
 };
-$("login").onsubmit=async e=>{
- e.preventDefault();$("enter").disabled=true;
- try{await api(first?"/api/register":"/api/login",Object.fromEntries(new FormData(e.target)));location.replace("/");}
- catch(err){say("loginerror",err.message);$("enter").disabled=false;}
+let mode="login";
+const form=$("login");
+function showMode(next) {
+ mode=next;
+ const reset=mode==="reset", signup=mode==="signup", login=mode==="login";
+ const title=first?"Create admin account":reset?"Reset password":signup?"Create account":"Sign in";
+ say("entryTitle",title);
+ say("enter",title);
+ say("intro",first?"Set up the administrator on this computer.":reset?
+ "Enter the code saved at signup. For Google accounts, sign in with Google. Team members should contact the admin.":
+ signup?"Create a private workspace. Choose a username using letters, digits, dots, underscores or dashes.":
+ "Review alerts and manage security incidents.");
+ say("loginerror","");
+ $("choices").hidden=first;
+ $("forgot").hidden=!login;
+ $("alternatives").hidden=!login;
+ $("switchMode").textContent=login?"Create account":"Back to sign in";
+ $("codeLabel").hidden=!reset;
+ form.elements.code.disabled=!reset;
+ form.elements.code.required=reset;
+ form.elements.code.value="";
+ form.elements.password.value="";
+ form.elements.password.autocomplete=login?"current-password":"new-password";
+ say("pwLabel",reset?"New password":"Password");
+ $("enter").disabled=false;
+}
+$("switchMode").onclick=()=>showMode(mode==="login"?"signup":"login");
+$("forgot").onclick=()=>showMode("reset");
+$("savedKey").onclick=()=>location.replace("/");
+form.onsubmit=async e=>{
+ e.preventDefault();
+ $("enter").disabled=true;
+ say("loginerror","");
+ try{
+  const result=await api("/api/"+(first?"register":mode),Object.fromEntries(new FormData(form)));
+  if(!result.recovery){location.replace("/");return;}
+  form.reset();
+  for(const id of ["entryTitle","intro","choices","login"])$(id).hidden=true;
+  say("newKey",result.recovery);
+  $("saveKey").hidden=false;
+ }catch(err){say("loginerror",err.message);$("enter").disabled=false;}
+};
+$("guestLogin").onclick=async()=>{
+ $("guestLogin").disabled=true;
+ say("loginerror","Preparing sample events…");
+ try{
+  await api("/api/guest",{});
+  try{await api("/api/demo",{count:12});}finally{location.replace("/");}
+ }catch(err){say("loginerror",err.message);$("guestLogin").disabled=false;}
 };
 $("logout").onclick=async()=>{await api("/api/logout",{});location.replace("/");};
 $("add").onsubmit=async e=>{
@@ -210,11 +255,16 @@ $("mail").onclick=async()=>{
 async function boot(){
  const s=await api("/api/session");first=s.first;
  if(!s.user){
-  say("intro",first?"First visit · Create the local admin account":location.protocol==="https:"?"Cloud workspace · Training data only. Changes may reset on restart.":"Sign in to your workspace");
-  say("enter",first?"Create admin account":"Sign in");$("enter").disabled=false;return;
+  showMode("login");
+  $("googleLogin").hidden=!s.google;
+  if(location.protocol==="https:"&&!s.postgres)say("storageMessage","Temporary cloud storage · Accounts and events may reset on restart.");
+  if(new URLSearchParams(location.search).has("google"))say("loginerror","Google sign-in was cancelled or failed. Please try again.");
+  return;
  }
  document.body.classList.remove("locked");$("entry").hidden=true;
- say("profile",s.user.name+" · "+s.user.role);
+ const role=s.user.role;
+ say("profile",role==="guest"?"Guest":role==="google"?"Google account":s.user.name+" · "+role);
+ document.querySelector("#overview .eyebrow").textContent=role==="guest"?"Guest demo · Temporary data":role==="admin"||role==="analyst"?"Team workspace":"Personal workspace";
  if(s.user.role==="admin"){
   startMonitor();
   $("admin").hidden=$("adminLink").hidden=false;

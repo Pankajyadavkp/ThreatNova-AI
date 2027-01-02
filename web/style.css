@@ -56,3 +56,16 @@ header,.topbar,.utility,button,.button,.filters,#analysis,#tools,#reports,#admin
 main{margin:0;padding:0}.tablewrap{overflow:visible}table{white-space:normal;table-layout:fixed}th,td{font-size:9pt;padding:3px;overflow-wrap:anywhere}
 #events tr>*:last-child{display:none}.panel{margin:6px 0;padding:6px}tr,.kpis,.metrics{break-inside:avoid}.chartgrid{display:block}
 }
+
+body.locked{background:radial-gradient(ellipse at 50% 10%,#251d41,transparent 60%),var(--bg);min-height:100vh;display:flow-root}
+#entry{margin:clamp(18px,5vh,64px) auto;width:min(94%,460px);padding:clamp(20px,5vw,34px);box-shadow:0 24px 80px #07051055}
+.identity{display:flex;align-items:center;gap:12px;font-size:1.2rem;letter-spacing:-.03em}
+.identity b,#newKey{color:var(--green)}
+#entry .authLinks{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}
+#entry .authLinks button{background:none;color:var(--green);width:auto;border:none;padding:8px 0;font-size:.83rem}
+.divider{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:.8rem;margin:8px 0 12px}
+.divider:before,.divider:after{content:"";height:1px;background:var(--border);flex:1}
+#googleLogin{width:100%;margin-bottom:10px}
+#loginerror:not(:empty),#saveKey{margin-top:14px}
+#newKey{display:block;overflow-wrap:anywhere;padding:16px;background:var(--bg);border-radius:8px;margin:15px 0;user-select:all}
+#saveKey h2{margin-bottom:12px}
